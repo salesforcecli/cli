@@ -25,7 +25,7 @@ $ npm install -g @salesforce/cli
 $ sf COMMAND
 running command...
 $ sf (--version|-v)
-@salesforce/cli/2.162.0 linux-x64 node-v26.14.0
+@salesforce/cli/2.162.1 linux-x64 node-v26.14.0
 $ sf --help [COMMAND]
 USAGE
   $ sf COMMAND
@@ -5833,7 +5833,7 @@ EXAMPLES
     $ sf org assign permset --name DreamHouse --on-behalf-of user1@my.org --on-behalf-of user2 --on-behalf-of user
 ```
 
-_See code: [@salesforce/plugin-user](https://github.com/salesforcecli/plugin-user/blob/6.0.13/src/commands/org/assign/permset.ts)_
+_See code: [@salesforce/plugin-user](https://github.com/salesforcecli/plugin-user/blob/6.1.0/src/commands/org/assign/permset.ts)_
 
 ## `sf org assign permsetlicense`
 
@@ -5880,7 +5880,7 @@ EXAMPLES
       user3
 ```
 
-_See code: [@salesforce/plugin-user](https://github.com/salesforcecli/plugin-user/blob/6.0.13/src/commands/org/assign/permsetlicense.ts)_
+_See code: [@salesforce/plugin-user](https://github.com/salesforcecli/plugin-user/blob/6.1.0/src/commands/org/assign/permsetlicense.ts)_
 
 ## `sf org auth show-access-token`
 
@@ -6513,7 +6513,7 @@ FLAG DESCRIPTIONS
     might be different than what you specify in the definition file.
 ```
 
-_See code: [@salesforce/plugin-user](https://github.com/salesforcecli/plugin-user/blob/6.0.13/src/commands/org/create/user.ts)_
+_See code: [@salesforce/plugin-user](https://github.com/salesforcecli/plugin-user/blob/6.1.0/src/commands/org/create/user.ts)_
 
 ## `sf org delete sandbox`
 
@@ -6725,7 +6725,7 @@ EXAMPLES
     $ sf org display user --target-org me@my.org --json
 ```
 
-_See code: [@salesforce/plugin-user](https://github.com/salesforcecli/plugin-user/blob/6.0.13/src/commands/org/display/user.ts)_
+_See code: [@salesforce/plugin-user](https://github.com/salesforcecli/plugin-user/blob/6.1.0/src/commands/org/display/user.ts)_
 
 ## `sf org enable tracking`
 
@@ -6775,8 +6775,8 @@ Generate a random password for scratch org users.
 
 ```
 USAGE
-  $ sf org generate password -o <value> [--json] [--flags-dir <value>] [-b <value>...] [-l <value>] [-c <value>]
-    [--api-version <value>]
+  $ sf org generate password -o <value> [--json] [--flags-dir <value>] [--no-prompt] [-b <value>...] [-l <value>] [-c
+    <value>] [--api-version <value>]
 
 FLAGS
   -b, --on-behalf-of=<value>...  Comma-separated list of usernames or aliases to assign the password to; must have been
@@ -6788,6 +6788,8 @@ FLAGS
   -o, --target-org=<value>       (required) Username or alias of the target org. Not required if the `target-org`
                                  configuration variable is already set.
       --api-version=<value>      Override the api version used for api requests made by this command
+      --no-prompt                Suppress the warning about future confirmation before displaying passwords in
+                                 plaintext.
 
 GLOBAL FLAGS
   --flags-dir=<value>  Import flag values from a directory.
@@ -6831,7 +6833,7 @@ EXAMPLES
     $ sf org generate password --on-behalf-of user1@my.org --on-behalf-of user2@my.org --on-behalf-of user3@my.org
 ```
 
-_See code: [@salesforce/plugin-user](https://github.com/salesforcecli/plugin-user/blob/6.0.13/src/commands/org/generate/password.ts)_
+_See code: [@salesforce/plugin-user](https://github.com/salesforcecli/plugin-user/blob/6.1.0/src/commands/org/generate/password.ts)_
 
 ## `sf org list`
 
@@ -7148,7 +7150,7 @@ EXAMPLES
     $ sf org list users --target-org me@my.org
 ```
 
-_See code: [@salesforce/plugin-user](https://github.com/salesforcecli/plugin-user/blob/6.0.13/src/commands/org/list/users.ts)_
+_See code: [@salesforce/plugin-user](https://github.com/salesforcecli/plugin-user/blob/6.1.0/src/commands/org/list/users.ts)_
 
 ## `sf org login access-token`
 
@@ -10020,7 +10022,7 @@ FLAG DESCRIPTIONS
     If you specify this flag, don’t specify --metadata or --source-dir.
 ```
 
-_See code: [@salesforce/plugin-deploy-retrieve](https://github.com/salesforcecli/plugin-deploy-retrieve/blob/4.4.7/src/commands/project/convert/mdapi.ts)_
+_See code: [@salesforce/plugin-deploy-retrieve](https://github.com/salesforcecli/plugin-deploy-retrieve/blob/4.4.10/src/commands/project/convert/mdapi.ts)_
 
 ## `sf project convert source`
 
@@ -10093,7 +10095,7 @@ FLAG DESCRIPTIONS
     Override the api version used for api requests made by this command
 ```
 
-_See code: [@salesforce/plugin-deploy-retrieve](https://github.com/salesforcecli/plugin-deploy-retrieve/blob/4.4.7/src/commands/project/convert/source.ts)_
+_See code: [@salesforce/plugin-deploy-retrieve](https://github.com/salesforcecli/plugin-deploy-retrieve/blob/4.4.10/src/commands/project/convert/source.ts)_
 
 ## `sf project convert source-behavior`
 
@@ -10152,7 +10154,7 @@ EXAMPLES
     $ sf project convert source-behavior --behavior decomposePermissionSetBeta --dry-run --preserve-temp-dir
 ```
 
-_See code: [@salesforce/plugin-deploy-retrieve](https://github.com/salesforcecli/plugin-deploy-retrieve/blob/4.4.7/src/commands/project/convert/source-behavior.ts)_
+_See code: [@salesforce/plugin-deploy-retrieve](https://github.com/salesforcecli/plugin-deploy-retrieve/blob/4.4.10/src/commands/project/convert/source-behavior.ts)_
 
 ## `sf project delete source`
 
@@ -10305,7 +10307,7 @@ FLAG DESCRIPTIONS
     - Separate the test names with spaces: --tests Test1 Test2 "Test With Space"
 ```
 
-_See code: [@salesforce/plugin-deploy-retrieve](https://github.com/salesforcecli/plugin-deploy-retrieve/blob/4.4.7/src/commands/project/delete/source.ts)_
+_See code: [@salesforce/plugin-deploy-retrieve](https://github.com/salesforcecli/plugin-deploy-retrieve/blob/4.4.10/src/commands/project/delete/source.ts)_
 
 ## `sf project delete tracking`
 
@@ -10342,7 +10344,7 @@ EXAMPLES
     $ sf project delete tracking --target-org my-scratch
 ```
 
-_See code: [@salesforce/plugin-deploy-retrieve](https://github.com/salesforcecli/plugin-deploy-retrieve/blob/4.4.7/src/commands/project/delete/tracking.ts)_
+_See code: [@salesforce/plugin-deploy-retrieve](https://github.com/salesforcecli/plugin-deploy-retrieve/blob/4.4.10/src/commands/project/delete/tracking.ts)_
 
 ## `sf project deploy cancel`
 
@@ -10414,7 +10416,7 @@ FLAG DESCRIPTIONS
     project deploy report".
 ```
 
-_See code: [@salesforce/plugin-deploy-retrieve](https://github.com/salesforcecli/plugin-deploy-retrieve/blob/4.4.7/src/commands/project/deploy/cancel.ts)_
+_See code: [@salesforce/plugin-deploy-retrieve](https://github.com/salesforcecli/plugin-deploy-retrieve/blob/4.4.10/src/commands/project/deploy/cancel.ts)_
 
 ## `sf project deploy preview`
 
@@ -10497,7 +10499,7 @@ FLAG DESCRIPTIONS
     All child components are included. If you specify this flag, don’t specify --metadata or --source-dir.
 ```
 
-_See code: [@salesforce/plugin-deploy-retrieve](https://github.com/salesforcecli/plugin-deploy-retrieve/blob/4.4.7/src/commands/project/deploy/preview.ts)_
+_See code: [@salesforce/plugin-deploy-retrieve](https://github.com/salesforcecli/plugin-deploy-retrieve/blob/4.4.10/src/commands/project/deploy/preview.ts)_
 
 ## `sf project deploy quick`
 
@@ -10590,7 +10592,7 @@ ERROR CODES
   Canceling (69)         The deploy is being canceled.
 ```
 
-_See code: [@salesforce/plugin-deploy-retrieve](https://github.com/salesforcecli/plugin-deploy-retrieve/blob/4.4.7/src/commands/project/deploy/quick.ts)_
+_See code: [@salesforce/plugin-deploy-retrieve](https://github.com/salesforcecli/plugin-deploy-retrieve/blob/4.4.10/src/commands/project/deploy/quick.ts)_
 
 ## `sf project deploy report`
 
@@ -10682,7 +10684,7 @@ FLAG DESCRIPTIONS
     --coverage-formatters lcov --coverage-formatters clover
 ```
 
-_See code: [@salesforce/plugin-deploy-retrieve](https://github.com/salesforcecli/plugin-deploy-retrieve/blob/4.4.7/src/commands/project/deploy/report.ts)_
+_See code: [@salesforce/plugin-deploy-retrieve](https://github.com/salesforcecli/plugin-deploy-retrieve/blob/4.4.10/src/commands/project/deploy/report.ts)_
 
 ## `sf project deploy resume`
 
@@ -10779,7 +10781,7 @@ ERROR CODES
   Canceling (69)         The deploy is being canceled.
 ```
 
-_See code: [@salesforce/plugin-deploy-retrieve](https://github.com/salesforcecli/plugin-deploy-retrieve/blob/4.4.7/src/commands/project/deploy/resume.ts)_
+_See code: [@salesforce/plugin-deploy-retrieve](https://github.com/salesforcecli/plugin-deploy-retrieve/blob/4.4.10/src/commands/project/deploy/resume.ts)_
 
 ## `sf project deploy start`
 
@@ -11054,7 +11056,7 @@ ERROR CODES
   Canceling (69)         The deploy is being canceled.
 ```
 
-_See code: [@salesforce/plugin-deploy-retrieve](https://github.com/salesforcecli/plugin-deploy-retrieve/blob/4.4.7/src/commands/project/deploy/start.ts)_
+_See code: [@salesforce/plugin-deploy-retrieve](https://github.com/salesforcecli/plugin-deploy-retrieve/blob/4.4.10/src/commands/project/deploy/start.ts)_
 
 ## `sf project deploy validate`
 
@@ -11267,7 +11269,7 @@ ERROR CODES
   Canceling (69)         The deploy is being canceled.
 ```
 
-_See code: [@salesforce/plugin-deploy-retrieve](https://github.com/salesforcecli/plugin-deploy-retrieve/blob/4.4.7/src/commands/project/deploy/validate.ts)_
+_See code: [@salesforce/plugin-deploy-retrieve](https://github.com/salesforcecli/plugin-deploy-retrieve/blob/4.4.10/src/commands/project/deploy/validate.ts)_
 
 ## `sf project generate manifest`
 
@@ -11363,7 +11365,7 @@ EXAMPLES
     $ sf project generate manifest --from-org test@myorg.com --excluded-metadata StandardValueSet
 ```
 
-_See code: [@salesforce/plugin-deploy-retrieve](https://github.com/salesforcecli/plugin-deploy-retrieve/blob/4.4.7/src/commands/project/generate/manifest.ts)_
+_See code: [@salesforce/plugin-deploy-retrieve](https://github.com/salesforcecli/plugin-deploy-retrieve/blob/4.4.10/src/commands/project/generate/manifest.ts)_
 
 ## `sf project list ignored`
 
@@ -11405,7 +11407,7 @@ EXAMPLES
     $ sf project list ignored --source-dir package.xml
 ```
 
-_See code: [@salesforce/plugin-deploy-retrieve](https://github.com/salesforcecli/plugin-deploy-retrieve/blob/4.4.7/src/commands/project/list/ignored.ts)_
+_See code: [@salesforce/plugin-deploy-retrieve](https://github.com/salesforcecli/plugin-deploy-retrieve/blob/4.4.10/src/commands/project/list/ignored.ts)_
 
 ## `sf project reset tracking`
 
@@ -11454,7 +11456,7 @@ EXAMPLES
     $ sf project reset tracking --revision 30
 ```
 
-_See code: [@salesforce/plugin-deploy-retrieve](https://github.com/salesforcecli/plugin-deploy-retrieve/blob/4.4.7/src/commands/project/reset/tracking.ts)_
+_See code: [@salesforce/plugin-deploy-retrieve](https://github.com/salesforcecli/plugin-deploy-retrieve/blob/4.4.10/src/commands/project/reset/tracking.ts)_
 
 ## `sf project retrieve preview`
 
@@ -11508,7 +11510,7 @@ FLAG DESCRIPTIONS
     production orgs.
 ```
 
-_See code: [@salesforce/plugin-deploy-retrieve](https://github.com/salesforcecli/plugin-deploy-retrieve/blob/4.4.7/src/commands/project/retrieve/preview.ts)_
+_See code: [@salesforce/plugin-deploy-retrieve](https://github.com/salesforcecli/plugin-deploy-retrieve/blob/4.4.10/src/commands/project/retrieve/preview.ts)_
 
 ## `sf project retrieve start`
 
@@ -11701,7 +11703,7 @@ ENVIRONMENT VARIABLES
   SF_USE_PROGRESS_BAR  Set to false to disable the progress bar when running the metadata deploy command.
 ```
 
-_See code: [@salesforce/plugin-deploy-retrieve](https://github.com/salesforcecli/plugin-deploy-retrieve/blob/4.4.7/src/commands/project/retrieve/start.ts)_
+_See code: [@salesforce/plugin-deploy-retrieve](https://github.com/salesforcecli/plugin-deploy-retrieve/blob/4.4.10/src/commands/project/retrieve/start.ts)_
 
 ## `sf schema generate field`
 
@@ -12038,7 +12040,7 @@ FLAG DESCRIPTIONS
     directory.
 ```
 
-_See code: [@salesforce/plugin-templates](https://github.com/salesforcecli/plugin-templates/blob/57.8.1/src/commands/template/generate/analytics/template.ts)_
+_See code: [@salesforce/plugin-templates](https://github.com/salesforcecli/plugin-templates/blob/57.9.0/src/commands/template/generate/analytics/template.ts)_
 
 ## `sf template generate apex class`
 
@@ -12100,7 +12102,7 @@ FLAG DESCRIPTIONS
     Supplied parameter values or default values are filled into a copy of the template.
 ```
 
-_See code: [@salesforce/plugin-templates](https://github.com/salesforcecli/plugin-templates/blob/57.8.1/src/commands/template/generate/apex/class.ts)_
+_See code: [@salesforce/plugin-templates](https://github.com/salesforcecli/plugin-templates/blob/57.9.0/src/commands/template/generate/apex/class.ts)_
 
 ## `sf template generate apex trigger`
 
@@ -12170,7 +12172,7 @@ FLAG DESCRIPTIONS
     Supplied parameter values or default values are filled into a copy of the template.
 ```
 
-_See code: [@salesforce/plugin-templates](https://github.com/salesforcecli/plugin-templates/blob/57.8.1/src/commands/template/generate/apex/trigger.ts)_
+_See code: [@salesforce/plugin-templates](https://github.com/salesforcecli/plugin-templates/blob/57.9.0/src/commands/template/generate/apex/trigger.ts)_
 
 ## `sf template generate digital-experience site`
 
@@ -12224,7 +12226,7 @@ FLAG DESCRIPTIONS
     project, defaults to the current directory.
 ```
 
-_See code: [@salesforce/plugin-templates](https://github.com/salesforcecli/plugin-templates/blob/57.8.1/src/commands/template/generate/digital-experience/site.ts)_
+_See code: [@salesforce/plugin-templates](https://github.com/salesforcecli/plugin-templates/blob/57.9.0/src/commands/template/generate/digital-experience/site.ts)_
 
 ## `sf template generate flexipage`
 
@@ -12306,7 +12308,7 @@ FLAG DESCRIPTIONS
     'Custom_Object__c'. This sets the `sobjectType` field in the FlexiPage metadata.
 ```
 
-_See code: [@salesforce/plugin-templates](https://github.com/salesforcecli/plugin-templates/blob/57.8.1/src/commands/template/generate/flexipage/index.ts)_
+_See code: [@salesforce/plugin-templates](https://github.com/salesforcecli/plugin-templates/blob/57.9.0/src/commands/template/generate/flexipage/index.ts)_
 
 ## `sf template generate lightning-out`
 
@@ -12417,7 +12419,7 @@ FLAG DESCRIPTIONS
     below 69.0, because deploying a CLWR app without a site at 69.0 or later removes the app's existing site link.
 ```
 
-_See code: [@salesforce/plugin-templates](https://github.com/salesforcecli/plugin-templates/blob/57.8.1/src/commands/template/generate/lightning-out/index.ts)_
+_See code: [@salesforce/plugin-templates](https://github.com/salesforcecli/plugin-templates/blob/57.9.0/src/commands/template/generate/lightning-out/index.ts)_
 
 ## `sf template generate lightning app`
 
@@ -12475,7 +12477,7 @@ FLAG DESCRIPTIONS
     field in the DX project's "sfdx-project.json" file.
 ```
 
-_See code: [@salesforce/plugin-templates](https://github.com/salesforcecli/plugin-templates/blob/57.8.1/src/commands/template/generate/lightning/app.ts)_
+_See code: [@salesforce/plugin-templates](https://github.com/salesforcecli/plugin-templates/blob/57.9.0/src/commands/template/generate/lightning/app.ts)_
 
 ## `sf template generate lightning component`
 
@@ -12552,7 +12554,7 @@ FLAG DESCRIPTIONS
     field in the DX project's "sfdx-project.json" file.
 ```
 
-_See code: [@salesforce/plugin-templates](https://github.com/salesforcecli/plugin-templates/blob/57.8.1/src/commands/template/generate/lightning/component.ts)_
+_See code: [@salesforce/plugin-templates](https://github.com/salesforcecli/plugin-templates/blob/57.9.0/src/commands/template/generate/lightning/component.ts)_
 
 ## `sf template generate lightning event`
 
@@ -12610,7 +12612,7 @@ FLAG DESCRIPTIONS
     field in the DX project's "sfdx-project.json" file.
 ```
 
-_See code: [@salesforce/plugin-templates](https://github.com/salesforcecli/plugin-templates/blob/57.8.1/src/commands/template/generate/lightning/event.ts)_
+_See code: [@salesforce/plugin-templates](https://github.com/salesforcecli/plugin-templates/blob/57.9.0/src/commands/template/generate/lightning/event.ts)_
 
 ## `sf template generate lightning interface`
 
@@ -12668,7 +12670,7 @@ FLAG DESCRIPTIONS
     field in the DX project's "sfdx-project.json" file.
 ```
 
-_See code: [@salesforce/plugin-templates](https://github.com/salesforcecli/plugin-templates/blob/57.8.1/src/commands/template/generate/lightning/interface.ts)_
+_See code: [@salesforce/plugin-templates](https://github.com/salesforcecli/plugin-templates/blob/57.9.0/src/commands/template/generate/lightning/interface.ts)_
 
 ## `sf template generate lightning test`
 
@@ -12726,7 +12728,7 @@ FLAG DESCRIPTIONS
     field in the DX project's "sfdx-project.json" file.
 ```
 
-_See code: [@salesforce/plugin-templates](https://github.com/salesforcecli/plugin-templates/blob/57.8.1/src/commands/template/generate/lightning/test.ts)_
+_See code: [@salesforce/plugin-templates](https://github.com/salesforcecli/plugin-templates/blob/57.9.0/src/commands/template/generate/lightning/test.ts)_
 
 ## `sf template generate project`
 
@@ -12736,21 +12738,25 @@ Generate a Salesforce DX project.
 USAGE
   $ sf template generate project -n <value> [--json] [--flags-dir <value>] [-t
     standard|empty|analytics|reactinternalapp|reactexternalapp|angularinternalapp|angularexternalapp|vueinternalapp|vuee
-    xternalapp|agent] [-d <value>] [-s <value>] [-p <value>] [-x] [--lwc-language javascript|typescript] [--api-version
-    <value>]
+    xternalapp|agent|compute] [-d <value>] [-s <value>] [-p <value>] [-x] [--lwc-language javascript|typescript]
+    [--compute-language node|python] [--compute-contact-email <value>] [--api-version <value>]
 
 FLAGS
-  -d, --output-dir=<value>           [default: .] Directory for saving the created files.
-  -n, --name=<value>                 (required) Name of the generated project.
-  -p, --default-package-dir=<value>  [default: force-app] Default package directory name.
-  -s, --namespace=<value>            Namespace associated with this project and any connected scratch orgs.
-  -t, --template=<option>            [default: standard] Template to use for project creation.
-                                     <options: standard|empty|analytics|reactinternalapp|reactexternalapp|angularinterna
-                                     lapp|angularexternalapp|vueinternalapp|vueexternalapp|agent>
-  -x, --manifest                     Generate a manifest (package.xml) for change-set based development.
-      --api-version=<value>          Will set this version as sourceApiVersion in the sfdx-project.json file
-      --lwc-language=<option>        Language of the Lightning Web Components. If not specified, "javascript" is used.
-                                     <options: javascript|typescript>
+  -d, --output-dir=<value>             [default: .] Directory for saving the created files.
+  -n, --name=<value>                   (required) Name of the generated project.
+  -p, --default-package-dir=<value>    [default: force-app] Default package directory name.
+  -s, --namespace=<value>              Namespace associated with this project and any connected scratch orgs.
+  -t, --template=<option>              [default: standard] Template to use for project creation.
+                                       <options: standard|empty|analytics|reactinternalapp|reactexternalapp|angularinter
+                                       nalapp|angularexternalapp|vueinternalapp|vueexternalapp|agent|compute>
+  -x, --manifest                       Generate a manifest (package.xml) for change-set based development.
+      --api-version=<value>            Will set this version as sourceApiVersion in the sfdx-project.json file
+      --compute-contact-email=<value>  Contact email for the External Client App of the compute app. Valid only with the
+                                       compute template.
+      --compute-language=<option>      Language of the compute app. Required when you specify the compute template.
+                                       <options: node|python>
+      --lwc-language=<option>          Language of the Lightning Web Components. If not specified, "javascript" is used.
+                                       <options: javascript|typescript>
 
 GLOBAL FLAGS
   --flags-dir=<value>  Import flag values from a directory.
@@ -12792,6 +12798,15 @@ EXAMPLES
 
     $ sf template generate project --name mywork --lwc-language typescript
 
+  Generate a project that contains a Node.js compute app called "mycompute":
+
+    $ sf template generate project --name mycompute --template compute --compute-language node
+
+  Generate a project that contains a Python compute app and its External Client App metadata:
+
+    $ sf template generate project --name mycompute --template compute --compute-language python \
+      --compute-contact-email dev@example.com
+
 FLAG DESCRIPTIONS
   -d, --output-dir=<value>  Directory for saving the created files.
 
@@ -12807,7 +12822,7 @@ FLAG DESCRIPTIONS
 
     Metadata items such as classes and Lightning bundles are placed inside this folder.
 
-  -t, --template=standard|empty|analytics|reactinternalapp|reactexternalapp|angularinternalapp|angularexternalapp|vueinternalapp|vueexternalapp|agent
+  -t, --template=standard|empty|analytics|reactinternalapp|reactexternalapp|angularinternalapp|angularexternalapp|vueinternalapp|vueexternalapp|agent|compute
 
     Template to use for project creation.
 
@@ -12845,6 +12860,10 @@ FLAG DESCRIPTIONS
     The agent template provides project scaffolding for building Agentforce agents and includes a sample agent called
     Local Info Agent.
 
+    The compute template provides a project that contains a starter compute app, named after the project, that runs on
+    Elastic Compute. You must also specify the language of the app with --compute-language. To also generate the
+    External Client App metadata that the app needs, specify --compute-contact-email.
+
   -x, --manifest  Generate a manifest (package.xml) for change-set based development.
 
     Generates a default manifest (package.xml) for fetching Apex, Visualforce, Lightning components, and static
@@ -12854,6 +12873,18 @@ FLAG DESCRIPTIONS
 
     Override the api version used for api requests made by this command
 
+  --compute-contact-email=<value>
+
+    Contact email for the External Client App of the compute app. Valid only with the compute template.
+
+    When you specify this flag, the project also contains the External Client App metadata files that the compute app
+    needs to call back into your org, with this email as the contact. Without it, those files aren't generated.
+
+  --compute-language=node|python  Language of the compute app. Required when you specify the compute template.
+
+    Choose "node" for a Node.js app or "python" for a Python app. This flag is valid only with the compute template and
+    has no default value.
+
   --lwc-language=javascript|typescript  Language of the Lightning Web Components. If not specified, "javascript" is used.
 
     When set to `'typescript'`, generates TypeScript configuration files (tsconfig.json, package.json with TypeScript
@@ -12862,7 +12893,7 @@ FLAG DESCRIPTIONS
     server-side type stripping.
 ```
 
-_See code: [@salesforce/plugin-templates](https://github.com/salesforcecli/plugin-templates/blob/57.8.1/src/commands/template/generate/project/index.ts)_
+_See code: [@salesforce/plugin-templates](https://github.com/salesforcecli/plugin-templates/blob/57.9.0/src/commands/template/generate/project/index.ts)_
 
 ## `sf template generate static-resource`
 
@@ -12925,7 +12956,7 @@ FLAG DESCRIPTIONS
     etc.
 ```
 
-_See code: [@salesforce/plugin-templates](https://github.com/salesforcecli/plugin-templates/blob/57.8.1/src/commands/template/generate/static-resource/index.ts)_
+_See code: [@salesforce/plugin-templates](https://github.com/salesforcecli/plugin-templates/blob/57.9.0/src/commands/template/generate/static-resource/index.ts)_
 
 ## `sf template generate ui-bundle`
 
@@ -13020,7 +13051,7 @@ FLAG DESCRIPTIONS
     Supplied parameter values or default values are filled into a copy of the template.
 ```
 
-_See code: [@salesforce/plugin-templates](https://github.com/salesforcecli/plugin-templates/blob/57.8.1/src/commands/template/generate/ui-bundle/index.ts)_
+_See code: [@salesforce/plugin-templates](https://github.com/salesforcecli/plugin-templates/blob/57.9.0/src/commands/template/generate/ui-bundle/index.ts)_
 
 ## `sf template generate ui-embedding`
 
@@ -13099,7 +13130,7 @@ FLAG DESCRIPTIONS
     (announced by screen readers).
 ```
 
-_See code: [@salesforce/plugin-templates](https://github.com/salesforcecli/plugin-templates/blob/57.8.1/src/commands/template/generate/ui-embedding/index.ts)_
+_See code: [@salesforce/plugin-templates](https://github.com/salesforcecli/plugin-templates/blob/57.9.0/src/commands/template/generate/ui-embedding/index.ts)_
 
 ## `sf template generate visualforce component`
 
@@ -13156,7 +13187,7 @@ FLAG DESCRIPTIONS
     Supplied parameter values or default values are filled into a copy of the template.
 ```
 
-_See code: [@salesforce/plugin-templates](https://github.com/salesforcecli/plugin-templates/blob/57.8.1/src/commands/template/generate/visualforce/component.ts)_
+_See code: [@salesforce/plugin-templates](https://github.com/salesforcecli/plugin-templates/blob/57.9.0/src/commands/template/generate/visualforce/component.ts)_
 
 ## `sf template generate visualforce page`
 
@@ -13207,7 +13238,7 @@ FLAG DESCRIPTIONS
     The name can be up to 40 characters and must start with a letter.
 ```
 
-_See code: [@salesforce/plugin-templates](https://github.com/salesforcecli/plugin-templates/blob/57.8.1/src/commands/template/generate/visualforce/page.ts)_
+_See code: [@salesforce/plugin-templates](https://github.com/salesforcecli/plugin-templates/blob/57.9.0/src/commands/template/generate/visualforce/page.ts)_
 
 ## `sf update [CHANNEL]`
 
