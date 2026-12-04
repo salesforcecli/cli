@@ -2361,10 +2361,10 @@
     undici "^8.13.1"
     zod "^4.6.7"
 
-"@salesforce/plugin-deploy-retrieve@4.4.7":
-  version "4.4.7"
-  resolved "https://registry.yarnpkg.com/@salesforce/plugin-deploy-retrieve/-/plugin-deploy-retrieve-4.4.7.tgz#0a9e40e29b613781710ff618ddbe251b5c79d78e"
-  integrity sha512-1WuG/Q8y/uk6rNCIh4X+oRaGxJ95bZ72etVMjqS2bB9ahM0kvvejhy1WkKNJEX0VhZjmSP9xaX9d+yqx4sfkeQ==
+"@salesforce/plugin-deploy-retrieve@4.4.8":
+  version "4.4.8"
+  resolved "https://registry.yarnpkg.com/@salesforce/plugin-deploy-retrieve/-/plugin-deploy-retrieve-4.4.8.tgz#467b22183ca631f77ef16f6ebb08d3b42c30e5ae"
+  integrity sha512-DwIWwGwOWk7ZEg/jmHTlYNHjutvhTgpJpSF/E74lp8n256R4DmjWK8N58pl7YMPF3KWrarjROjNm9TTjFsNVAw==
   dependencies:
     "@inquirer/prompts" "^7.8.3"
     "@oclif/core" "^5.1.7"
@@ -2374,7 +2374,7 @@
     "@salesforce/kit" "^4.0.8"
     "@salesforce/plugin-info" "^4.0.27"
     "@salesforce/sf-plugins-core" "^13.0.7"
-    "@salesforce/source-deploy-retrieve" "^13.14.0"
+    "@salesforce/source-deploy-retrieve" "^13.15.0"
     "@salesforce/source-tracking" "^8.1.16"
     "@salesforce/ts-types" "^3.2.0"
     ansis "^3.17.0"
@@ -2552,10 +2552,10 @@
     semver "^7.8.2"
     which "^5"
 
-"@salesforce/plugin-user@6.0.13":
-  version "6.0.13"
-  resolved "https://registry.yarnpkg.com/@salesforce/plugin-user/-/plugin-user-6.0.13.tgz#f16ad47449cbe4ec6cc611ae62d429a9dddb2c8b"
-  integrity sha512-IH2Vvg8Lyjac7l9H2zPW9yXEhumWVaPXts+74XpNON2AK2heVJT+IoGISbaRac1b89hGJsoopC+knoAfm0h85w==
+"@salesforce/plugin-user@6.1.0":
+  version "6.1.0"
+  resolved "https://registry.yarnpkg.com/@salesforce/plugin-user/-/plugin-user-6.1.0.tgz#bf3b5f248f6e55633c5e4609a2b3890d5f22fc0e"
+  integrity sha512-X9O/cU5MG9//+438iGZ9fjFJH1iy0lDumDRd7N+rSmCZwZnKMZK1qkQ1KHJMzCCoy9I0VRm9doNfE7RUKBg7Jw==
   dependencies:
     "@salesforce/core" "^9.4.4"
     "@salesforce/kit" "^4.0.8"
@@ -2604,10 +2604,10 @@
     cli-progress "^3.12.0"
     terminal-link "^3.0.0"
 
-"@salesforce/source-deploy-retrieve@^13.0.0", "@salesforce/source-deploy-retrieve@^13.1.1", "@salesforce/source-deploy-retrieve@^13.14.0", "@salesforce/source-deploy-retrieve@^13.14.1", "@salesforce/source-deploy-retrieve@^13.3.1", "@salesforce/source-deploy-retrieve@^13.8.3":
-  version "13.14.5"
-  resolved "https://registry.yarnpkg.com/@salesforce/source-deploy-retrieve/-/source-deploy-retrieve-13.14.5.tgz#288c4451bd0cb5a9b32b26011fb2624a99e0da7a"
-  integrity sha512-5QXCQ8dP7S4vbSvetaX1L0SIO6v/qZlDjPSTTe7OpskLCI2Bvv+e13rMSo4UgHiAXHy8e6/YiIzvaWo2Q/sIiQ==
+"@salesforce/source-deploy-retrieve@^13.0.0", "@salesforce/source-deploy-retrieve@^13.1.1", "@salesforce/source-deploy-retrieve@^13.14.1", "@salesforce/source-deploy-retrieve@^13.15.0", "@salesforce/source-deploy-retrieve@^13.3.1", "@salesforce/source-deploy-retrieve@^13.8.3":
+  version "13.15.1"
+  resolved "https://registry.yarnpkg.com/@salesforce/source-deploy-retrieve/-/source-deploy-retrieve-13.15.1.tgz#d5b34939b94234c7cbaac5139d162df294d49981"
+  integrity sha512-ORvl2zyyp5xgjlvz1vUp4COlzcKCskJXzuLwdiMmNxpIjeJ8a2sBuz7bSluJKUFrbe5vDZepuyb2fVqkO1hKjA==
   dependencies:
     "@salesforce/core" "^9.6.0"
     "@salesforce/kit" "^4.0.9"
