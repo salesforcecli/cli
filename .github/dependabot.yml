@@ -16,5 +16,8 @@ updates:
       - dependency-name: '@oclif/plugin-*'
       - dependency-name: '@oclif/core'
       - dependency-name: '@salesforce/core'
+      # Pinned to 1.x so applicationinsights and @azure/opentelemetry-instrumentation-azure-sdk (^1.19.0) share the
+      # top-level copy. 2.x forces nested copies whose paths fail the Windows path length check. See W-25145475.
+      - dependency-name: '@opentelemetry/core'
       - dependency-name: '*'
         update-types: ['version-update:semver-major']
