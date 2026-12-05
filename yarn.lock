@@ -2030,10 +2030,10 @@
   resolved "https://registry.yarnpkg.com/@protobufjs/utf8/-/utf8-1.1.2.tgz#78d476333d85d5b1c792e257bca74ba080da49a4"
   integrity sha512-b1UQwcEZ4yCnMCD8DAL1VlbvBJE9/IX4FTIp7BG1xYpf29SLazLSrqUkj4w7Y5y7cCVP6E5tcqqcI0xemPkHug==
 
-"@salesforce/agents@^2.5.4":
-  version "2.6.0"
-  resolved "https://registry.yarnpkg.com/@salesforce/agents/-/agents-2.6.0.tgz#52c7cede55a3d229bfe50b1a1d5b8cfc22f1a51d"
-  integrity sha512-OXICQWWefTf9ZpzXiY0xvJrQrz6bNdPdZ1yp0W1G1DyPTok8KAdFX00K0bu6V8RMZKZNlGZgpzvWAcU0LUx7Fw==
+"@salesforce/agents@^2.7.0":
+  version "2.7.0"
+  resolved "https://registry.yarnpkg.com/@salesforce/agents/-/agents-2.7.0.tgz#cb8919fbb3464f1763ec768e87304d663a3498f9"
+  integrity sha512-RXlgY1t3Xx+3zNaenny7QfYtmXp8yuGd4aL+LmHi0nYlvL83z9ph54ko+flzOws13AvCMl6sizFebXHxgtvHZQ==
   dependencies:
     "@salesforce/core" "^9.0.0"
     "@salesforce/kit" "^4.0.0"
@@ -2174,16 +2174,16 @@
     object-treeify "^2"
     tinyglobby "^0.2.17"
 
-"@salesforce/plugin-agent@2.4.1":
-  version "2.4.1"
-  resolved "https://registry.yarnpkg.com/@salesforce/plugin-agent/-/plugin-agent-2.4.1.tgz#f40b079146a18ba070ce4b3a8e869f444fc0c338"
-  integrity sha512-FaQ4YJNgeUBQGkq3A0/6Bxo7H30hwEAC1IE1HndPbY8V8B/auZEPNgzFBgFHLiO+28KOXVl8uGS+SQU9IfOl3g==
+"@salesforce/plugin-agent@2.5.0":
+  version "2.5.0"
+  resolved "https://registry.yarnpkg.com/@salesforce/plugin-agent/-/plugin-agent-2.5.0.tgz#8dad49901c98b311043816aa35388f74ef9abf5d"
+  integrity sha512-UMtxwTAPC/KbIZlPXNIy75lRHKaESnywq7lh6+3pswWc9VFYGmvOa4fKwww+8Rf/IdUW6p2jSdDfPxccwP8Uhw==
   dependencies:
     "@inquirer/core" "^10.3.2"
     "@inquirer/prompts" "^7.10.1"
     "@oclif/core" "^5.0.0"
     "@oclif/multi-stage-output" "^1.0.0"
-    "@salesforce/agents" "^2.5.4"
+    "@salesforce/agents" "^2.7.0"
     "@salesforce/core" "^9.1.9"
     "@salesforce/kit" "^4.0.0"
     "@salesforce/sf-plugins-core" "^13.0.0"
