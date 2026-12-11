@@ -2208,10 +2208,10 @@
     strip-ansi "6.0.1"
     ts-retry-promise "^0.8.1"
 
-"@salesforce/core@^9.0.0", "@salesforce/core@^9.1.10", "@salesforce/core@^9.1.11", "@salesforce/core@^9.1.9", "@salesforce/core@^9.2.0", "@salesforce/core@^9.3.6", "@salesforce/core@^9.4.1", "@salesforce/core@^9.4.4", "@salesforce/core@^9.4.5", "@salesforce/core@^9.4.6", "@salesforce/core@^9.5.0", "@salesforce/core@^9.6.0", "@salesforce/core@^9.6.6":
-  version "9.6.6"
-  resolved "https://registry.yarnpkg.com/@salesforce/core/-/core-9.6.6.tgz#9e5f81f1289af9ac061b131f8583aceaa30b3072"
-  integrity sha512-sK9cyoiWzAujCZN95EbUmTvNW05cZW6HeOJA+BNUx5J5ilnD8e9AM/LeTiApepcg0PmL7KAzMfHMYGgijsnBYQ==
+"@salesforce/core@^9.0.0", "@salesforce/core@^9.1.10", "@salesforce/core@^9.1.11", "@salesforce/core@^9.1.9", "@salesforce/core@^9.2.0", "@salesforce/core@^9.4.1", "@salesforce/core@^9.4.4", "@salesforce/core@^9.4.5", "@salesforce/core@^9.4.6", "@salesforce/core@^9.5.0", "@salesforce/core@^9.6.0", "@salesforce/core@^9.6.6", "@salesforce/core@^9.7.0":
+  version "9.7.0"
+  resolved "https://registry.yarnpkg.com/@salesforce/core/-/core-9.7.0.tgz#d8b5fd707733d45d19bc4f4768119906c043479b"
+  integrity sha512-Vk3FzmVnWAX74Nh9F03voGeks/lQlI1SZjlYcgKALeVIo0GO2KYNzLgf3Iz4Y0LK69HiSMDYRxH8Zk+rCvG7jQ==
   dependencies:
     "@jsforce/jsforce-node" "^3.12.0"
     "@salesforce/kit" "^4.0.0"
@@ -2344,13 +2344,13 @@
     "@salesforce/sf-plugins-core" "^13.0.4"
     ansis "^3.3.1"
 
-"@salesforce/plugin-api@2.0.37":
-  version "2.0.37"
-  resolved "https://registry.yarnpkg.com/@salesforce/plugin-api/-/plugin-api-2.0.37.tgz#fab9cee235e47d278e34df3bed169cfd70b8b4c1"
-  integrity sha512-k0UN3TD4fjarR5pwfx2oUkKrq4rjlB//kbfovBgCI/Hsrz2UA1SVEp7jh1lJHoSWckxQdA8ipqQvbcjsxw87Aw==
+"@salesforce/plugin-api@2.1.0":
+  version "2.1.0"
+  resolved "https://registry.yarnpkg.com/@salesforce/plugin-api/-/plugin-api-2.1.0.tgz#008d4a24db990c61b7839ae20b60c6eeecfb2e72"
+  integrity sha512-XV4X1y0gekA2LDanZSfVkLOsWsSGS3r00pC/4CgjnqPWCbGTuOChZq8a7oQNrJEGpvyJAJY8bZyk+AwuiUu1xw==
   dependencies:
     "@oclif/core" "^5.1.15"
-    "@salesforce/core" "^9.3.6"
+    "@salesforce/core" "^9.7.0"
     "@salesforce/kit" "^4.0.10"
     "@salesforce/sf-plugins-core" "^13.0.7"
     "@salesforce/ts-types" "^3.2.4"
@@ -2389,14 +2389,14 @@
     debug "^4.4.3"
     handlebars "^4.7.10"
 
-"@salesforce/plugin-data@5.1.37":
-  version "5.1.37"
-  resolved "https://registry.yarnpkg.com/@salesforce/plugin-data/-/plugin-data-5.1.37.tgz#d2e79e79b3a9c3839b99428a2b1b901c640a7ba3"
-  integrity sha512-LvyH2JXwomzKSX5EgpR/n7SylVAOruDxwl1fkWqas/iiYGMwLfP6kDk9MoESawwx1VFZnrL9Jppyqci/eaNdog==
+"@salesforce/plugin-data@5.2.0":
+  version "5.2.0"
+  resolved "https://registry.yarnpkg.com/@salesforce/plugin-data/-/plugin-data-5.2.0.tgz#cac013c5ca6ded1dd67845bec517abedecdfa76a"
+  integrity sha512-2FKO61dhUBAOOTMNbIUHlnHZ45x97qqCqzOK3IBL3y4D+XkC4yUPbszVNlhiXYSV5Vk+gXQpgFEseaGYWTUGBw==
   dependencies:
     "@jsforce/jsforce-node" "^3.13.4"
     "@oclif/multi-stage-output" "^1.0.9"
-    "@salesforce/core" "^9.5.0"
+    "@salesforce/core" "^9.7.0"
     "@salesforce/kit" "^4.0.0"
     "@salesforce/sf-plugins-core" "^13.0.4"
     "@salesforce/ts-types" "^3.2.4"
