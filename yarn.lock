@@ -2309,10 +2309,10 @@
     object-treeify "^2"
     tinyglobby "^0.2.17"
 
-"@salesforce/plugin-agent@2.5.1":
-  version "2.5.1"
-  resolved "https://registry.yarnpkg.com/@salesforce/plugin-agent/-/plugin-agent-2.5.1.tgz#48d3fd01567a6b51d2b4d008f29b7ec5fd8296ef"
-  integrity sha512-h6xlsAQlwrsejbfaDqiiOpv9qWWPIAOwvn5YO9ycqc61+qD5GbvgFDy/skOK+/9iPAHKLVGovIx51Z6ZZj+w0g==
+"@salesforce/plugin-agent@2.5.3":
+  version "2.5.3"
+  resolved "https://registry.yarnpkg.com/@salesforce/plugin-agent/-/plugin-agent-2.5.3.tgz#9305fdae22d3359843e274202a668fc900335ee8"
+  integrity sha512-keGPLEr1afJGWm07V+zq1sEFqyrOKlf66JHp9boPtDaa/vL2iPKk0B+yz4O+q9SUVRToeSycoveEwDsqY16GdQ==
   dependencies:
     "@inquirer/core" "^13.0.0"
     "@inquirer/prompts" "^9.0.0"
@@ -2359,15 +2359,15 @@
     got "^13.0.0"
     proxy-agent "^8.0.3"
 
-"@salesforce/plugin-auth@6.0.10":
-  version "6.0.10"
-  resolved "https://registry.yarnpkg.com/@salesforce/plugin-auth/-/plugin-auth-6.0.10.tgz#e22fb8569c1ddd931e062f72b7e42227947a95e8"
-  integrity sha512-O8eQOBw7gxz0cE02vRpf3PqgOQIvglX/AxK8v/HTHEQi49Zl8L74vPkYy7jXFy9QTvI6oKbgGSDMKX1m7iPA3w==
+"@salesforce/plugin-auth@6.1.0":
+  version "6.1.0"
+  resolved "https://registry.yarnpkg.com/@salesforce/plugin-auth/-/plugin-auth-6.1.0.tgz#9a5bef8256311a9dceb4da4b378d021e4371583c"
+  integrity sha512-xMcUc2oDZmXATKn6nvmJSsokmIcMYPZFIf54ySecOnydiKb+xV45ddgheUsO4KygY3s1VvWmddzfxsAXHBa+ig==
   dependencies:
     "@inquirer/checkbox" "^2.5.0"
     "@inquirer/select" "^2.5.0"
     "@oclif/core" "^5.0.0"
-    "@salesforce/core" "^9.1.11"
+    "@salesforce/core" "^9.7.0"
     "@salesforce/kit" "^4.0.0"
     "@salesforce/plugin-info" "^4.0.10"
     "@salesforce/sf-plugins-core" "^13.0.4"
