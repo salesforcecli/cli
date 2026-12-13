@@ -1702,7 +1702,7 @@
     node-gyp "^12.1.0"
     proc-log "^6.0.0"
 
-"@oclif/core@5.1.17", "@oclif/core@^5.0.0", "@oclif/core@^5.1.11", "@oclif/core@^5.1.12", "@oclif/core@^5.1.13", "@oclif/core@^5.1.15", "@oclif/core@^5.1.17", "@oclif/core@^5.1.7", "@oclif/core@^5.1.8", "@oclif/core@^5.1.9":
+"@oclif/core@5.1.17", "@oclif/core@^5.0.0", "@oclif/core@^5.1.11", "@oclif/core@^5.1.12", "@oclif/core@^5.1.15", "@oclif/core@^5.1.17", "@oclif/core@^5.1.7", "@oclif/core@^5.1.8", "@oclif/core@^5.1.9":
   version "5.1.17"
   resolved "https://registry.yarnpkg.com/@oclif/core/-/core-5.1.17.tgz#0adf294475ac7587d6ee26cd42215771abb731f4"
   integrity sha512-1uljF/F9RWNe1ZM+KKTUzIGmLmfhrfMFw39ZV6OFKKGRIil9HavTlbknhyOw63lGWxdwgEnlcVJlJqF/g9CJ0Q==
@@ -1764,22 +1764,22 @@
     semver "^7.8.5"
     ts-json-schema-generator "^2.9.0"
 
-"@oclif/plugin-commands@5.0.15":
-  version "5.0.15"
-  resolved "https://registry.yarnpkg.com/@oclif/plugin-commands/-/plugin-commands-5.0.15.tgz#b108200b9c8bcb90783a9335f406ec0baa2281fb"
-  integrity sha512-8Ns7+S9ayJ8amgsWyz4l10Ja3sB2/IgHPGMB9VoaYiOWqpKQg7R85VRLfJ0egRiiZtZtE/nMmFT5P5kFGEvbdg==
+"@oclif/plugin-commands@5.0.16":
+  version "5.0.16"
+  resolved "https://registry.yarnpkg.com/@oclif/plugin-commands/-/plugin-commands-5.0.16.tgz#7472c70370ef0650f84a62cdbd83cb43ea11fdc0"
+  integrity sha512-2PMLX+nlnw6HJDxh8nxsfBzNB5+Q9XOB/+SdTu5DPi8Xqzzhkwst3tKUCeqQEN2sr8yWYR1fdNrAJ0ZUFxWI4g==
   dependencies:
-    "@oclif/core" "^5.1.12"
+    "@oclif/core" "^5.1.17"
     "@oclif/table" "^1.0.8"
     lodash "^4.18.1"
     object-treeify "^4.0.1"
 
-"@oclif/plugin-help@7.0.12", "@oclif/plugin-help@^7.0.0":
-  version "7.0.12"
-  resolved "https://registry.yarnpkg.com/@oclif/plugin-help/-/plugin-help-7.0.12.tgz#ac91234b6cfced49a4b8b3e46991f6db9631f37a"
-  integrity sha512-7yCVyj58hBbqiZWXnUBu3PoIKTSZc7rD7941+nqxZiRnrbPcb1hWaTZ/KjtlH6cFhp5SxUtoWjC/AmU3gIBCBg==
+"@oclif/plugin-help@7.0.13", "@oclif/plugin-help@^7.0.0":
+  version "7.0.13"
+  resolved "https://registry.yarnpkg.com/@oclif/plugin-help/-/plugin-help-7.0.13.tgz#acff6e2137ba23c6697690bea9d7a1d412f8a0b9"
+  integrity sha512-JhT03ovbzGfQ+E/v75MDToDQHJxr6aFXxy8z9BGxaaBGg8v/YCT3peg+XQkvuf3InMaugGqq5vxxXx8V6zE0BA==
   dependencies:
-    "@oclif/core" "^5.1.15"
+    "@oclif/core" "^5.1.17"
 
 "@oclif/plugin-not-found@4.0.7", "@oclif/plugin-not-found@^4.0.0":
   version "4.0.7"
@@ -1791,12 +1791,12 @@
     ansis "^3.17.0"
     fast-levenshtein "^3.0.0"
 
-"@oclif/plugin-plugins@7.0.20":
-  version "7.0.20"
-  resolved "https://registry.yarnpkg.com/@oclif/plugin-plugins/-/plugin-plugins-7.0.20.tgz#f145091e9c549f1563c3c16ba61af9def0cda60d"
-  integrity sha512-dJfR++8jGDLfRNwAoofBRICbxdMxvjntsI5aG9TxEXuxHCuX6GgjmdROg7n3JAS9vfRjAH4bVh2koGu6oBUNhQ==
+"@oclif/plugin-plugins@7.0.21":
+  version "7.0.21"
+  resolved "https://registry.yarnpkg.com/@oclif/plugin-plugins/-/plugin-plugins-7.0.21.tgz#2692a6c68b1e7fca37db3bc32b00f81de43dcba8"
+  integrity sha512-8JsN2mq82p5W95ba39wpylvL8wSsroy7CqGWF5yOlgALRmlOc4zvRFwXoVYJZxQDz+nDB80oHicTp8WRo45ujw==
   dependencies:
-    "@oclif/core" "^5.1.13"
+    "@oclif/core" "^5.1.17"
     ansis "^3.17.0"
     debug "^4.4.0"
     npm "^11.21.3"
@@ -1833,12 +1833,12 @@
     semver "^7.8.6"
     tar-fs "^2.1.6"
 
-"@oclif/plugin-version@3.0.13":
-  version "3.0.13"
-  resolved "https://registry.yarnpkg.com/@oclif/plugin-version/-/plugin-version-3.0.13.tgz#73d73479ea13037eae22027c9ade28fbb95e44f5"
-  integrity sha512-s9nNoOXpiw5RDubK5NkRCu2m91s13KMc+gs6WhoTG9EgNF1VwJhwKg1Bh28ghg2yZ3D83uttaWyFIWZRKbJSMA==
+"@oclif/plugin-version@3.0.14":
+  version "3.0.14"
+  resolved "https://registry.yarnpkg.com/@oclif/plugin-version/-/plugin-version-3.0.14.tgz#ddbb1b7c3fc082ea0418639e621b8637e4806c57"
+  integrity sha512-aObcBVukZjUZOH9sI9GtVhG1MjDQa1pdQzOppTpEnLtMeHpRbyQxBf2RXL+2FCsU6LKafShqA0vfT4lm/LJpPQ==
   dependencies:
-    "@oclif/core" "^5.1.13"
+    "@oclif/core" "^5.1.17"
     ansis "^3.17.0"
     which "^4"
 
@@ -2309,10 +2309,10 @@
     object-treeify "^2"
     tinyglobby "^0.2.17"
 
-"@salesforce/plugin-agent@2.5.1":
-  version "2.5.1"
-  resolved "https://registry.yarnpkg.com/@salesforce/plugin-agent/-/plugin-agent-2.5.1.tgz#48d3fd01567a6b51d2b4d008f29b7ec5fd8296ef"
-  integrity sha512-h6xlsAQlwrsejbfaDqiiOpv9qWWPIAOwvn5YO9ycqc61+qD5GbvgFDy/skOK+/9iPAHKLVGovIx51Z6ZZj+w0g==
+"@salesforce/plugin-agent@2.5.3":
+  version "2.5.3"
+  resolved "https://registry.yarnpkg.com/@salesforce/plugin-agent/-/plugin-agent-2.5.3.tgz#9305fdae22d3359843e274202a668fc900335ee8"
+  integrity sha512-keGPLEr1afJGWm07V+zq1sEFqyrOKlf66JHp9boPtDaa/vL2iPKk0B+yz4O+q9SUVRToeSycoveEwDsqY16GdQ==
   dependencies:
     "@inquirer/core" "^13.0.0"
     "@inquirer/prompts" "^9.0.0"
@@ -2359,15 +2359,15 @@
     got "^13.0.0"
     proxy-agent "^8.0.3"
 
-"@salesforce/plugin-auth@6.0.10":
-  version "6.0.10"
-  resolved "https://registry.yarnpkg.com/@salesforce/plugin-auth/-/plugin-auth-6.0.10.tgz#e22fb8569c1ddd931e062f72b7e42227947a95e8"
-  integrity sha512-O8eQOBw7gxz0cE02vRpf3PqgOQIvglX/AxK8v/HTHEQi49Zl8L74vPkYy7jXFy9QTvI6oKbgGSDMKX1m7iPA3w==
+"@salesforce/plugin-auth@6.1.0":
+  version "6.1.0"
+  resolved "https://registry.yarnpkg.com/@salesforce/plugin-auth/-/plugin-auth-6.1.0.tgz#9a5bef8256311a9dceb4da4b378d021e4371583c"
+  integrity sha512-xMcUc2oDZmXATKn6nvmJSsokmIcMYPZFIf54ySecOnydiKb+xV45ddgheUsO4KygY3s1VvWmddzfxsAXHBa+ig==
   dependencies:
     "@inquirer/checkbox" "^2.5.0"
     "@inquirer/select" "^2.5.0"
     "@oclif/core" "^5.0.0"
-    "@salesforce/core" "^9.1.11"
+    "@salesforce/core" "^9.7.0"
     "@salesforce/kit" "^4.0.0"
     "@salesforce/plugin-info" "^4.0.10"
     "@salesforce/sf-plugins-core" "^13.0.4"
@@ -2409,10 +2409,10 @@
     undici "^8.14.0"
     zod "^4.6.7"
 
-"@salesforce/plugin-deploy-retrieve@4.4.13":
-  version "4.4.13"
-  resolved "https://registry.yarnpkg.com/@salesforce/plugin-deploy-retrieve/-/plugin-deploy-retrieve-4.4.13.tgz#74059eb6d4a989d70fb588ee0ebd261a428bde9c"
-  integrity sha512-WhlnoVncbrOGrDjR7EKG8r+N4ySC0xsEFFtfGBmy9rm/MENJ1LfV5c7sc72XN5MnM05DIs7bh/Lay+s50YkJgw==
+"@salesforce/plugin-deploy-retrieve@4.4.15":
+  version "4.4.15"
+  resolved "https://registry.yarnpkg.com/@salesforce/plugin-deploy-retrieve/-/plugin-deploy-retrieve-4.4.15.tgz#e752a744d1f063fb57f61aa467b6d0dd46df893b"
+  integrity sha512-CnPnTTK3WoS1Xv0nNgaP6Us6Qq+BHcqWPb0JDDyJEb5lG5UOPm93uKiuNEgKsSXIbhzUvNAdnH6GFeqMe4uAaA==
   dependencies:
     "@inquirer/prompts" "^7.8.3"
     "@oclif/core" "^5.1.7"
@@ -2421,9 +2421,9 @@
     "@salesforce/core" "^9.6.0"
     "@salesforce/kit" "^4.0.8"
     "@salesforce/plugin-info" "^4.0.27"
-    "@salesforce/sf-plugins-core" "^13.0.7"
+    "@salesforce/sf-plugins-core" "^13.0.14"
     "@salesforce/source-deploy-retrieve" "^13.16.1"
-    "@salesforce/source-tracking" "^8.1.16"
+    "@salesforce/source-tracking" "^8.1.17"
     "@salesforce/ts-types" "^3.2.0"
     ansis "^3.17.0"
     terminal-link "^3.0.0"
@@ -2560,15 +2560,15 @@
     js2xmlparser "^4.0.2"
     tinyglobby "^0.2.17"
 
-"@salesforce/plugin-telemetry@4.3.3":
-  version "4.3.3"
-  resolved "https://registry.yarnpkg.com/@salesforce/plugin-telemetry/-/plugin-telemetry-4.3.3.tgz#cbec454c923f818cc7cc4a4d9ae9dd635deefe33"
-  integrity sha512-2zCDkss2/vBQhjoSYwO75Sg5xXA3E3kkomBBDTNJLBJczZHqulgWa/D3HtwQ8Uy+1zcjHuyZBdPn0XI/XxhPUw==
+"@salesforce/plugin-telemetry@4.3.4":
+  version "4.3.4"
+  resolved "https://registry.yarnpkg.com/@salesforce/plugin-telemetry/-/plugin-telemetry-4.3.4.tgz#5cb8168cf0c104920f5752c1fbe5c6cc9d2272e0"
+  integrity sha512-p6vBjpjH1lV2gfgTjMv+Jtqyo7kaK1EOuqF0/dNtEVIX+cgL7glXBbMKluyNKyhmrNOINg7c+Lz2IK6p4i3eug==
   dependencies:
     "@oclif/core" "^5.0.0"
     "@salesforce/core" "^9.4.5"
     "@salesforce/kit" "^4.0.10"
-    "@salesforce/sf-plugins-core" "^13.0.4"
+    "@salesforce/sf-plugins-core" "^13.0.14"
     "@salesforce/telemetry" "^7.1.26"
     "@salesforce/ts-types" "^3.0.1"
     debug "^4.4.3"
@@ -2636,7 +2636,7 @@
     cli-progress "^3.12.0"
     terminal-link "^3.0.0"
 
-"@salesforce/source-deploy-retrieve@^13.1.1", "@salesforce/source-deploy-retrieve@^13.14.5", "@salesforce/source-deploy-retrieve@^13.16.1", "@salesforce/source-deploy-retrieve@^13.16.3", "@salesforce/source-deploy-retrieve@^13.3.1", "@salesforce/source-deploy-retrieve@^13.8.3":
+"@salesforce/source-deploy-retrieve@^13.1.1", "@salesforce/source-deploy-retrieve@^13.14.5", "@salesforce/source-deploy-retrieve@^13.15.2", "@salesforce/source-deploy-retrieve@^13.16.1", "@salesforce/source-deploy-retrieve@^13.16.3", "@salesforce/source-deploy-retrieve@^13.3.1":
   version "13.16.3"
   resolved "https://registry.yarnpkg.com/@salesforce/source-deploy-retrieve/-/source-deploy-retrieve-13.16.3.tgz#a4ae1491b980c6a792b702e987ff44fb3386a9c9"
   integrity sha512-JdhOrjIYwn5/VZfJdUyKZfqEfUAeYvLJC9qDmPN3LU/1/uJBTqMj+RWmVGy+fdU8ZdFyy4oHYTmramImxlnwdw==
@@ -2658,14 +2658,14 @@
     tar-stream "^3.2.1"
     yaml "^2.9.1"
 
-"@salesforce/source-tracking@^8.1.16":
-  version "8.1.16"
-  resolved "https://registry.yarnpkg.com/@salesforce/source-tracking/-/source-tracking-8.1.16.tgz#48f2c89e8f9224532fca31f3b9258aec40a6ecd6"
-  integrity sha512-hl8KXvnbT6sBiy7QXbghAymbXDYlb8Q9BjBAVDuuERAEEWC2suHBI9tbrmlKH2pn+t+NcmtlqA93aFZzj9fX7w==
+"@salesforce/source-tracking@^8.1.17":
+  version "8.1.17"
+  resolved "https://registry.yarnpkg.com/@salesforce/source-tracking/-/source-tracking-8.1.17.tgz#32a37a92bd113080da304849ae2e4fa24629308c"
+  integrity sha512-5RmSN/nu9RuB/lDKttX0EOfjTC3Kr1buusd73KmJTlepxSDcJgRFxZxFvV2/FA/dtN5s+xN2j2Ly+InI4DwYTA==
   dependencies:
     "@salesforce/core" "^9.4.1"
     "@salesforce/kit" "^4.0.7"
-    "@salesforce/source-deploy-retrieve" "^13.8.3"
+    "@salesforce/source-deploy-retrieve" "^13.15.2"
     "@salesforce/ts-types" "^3.2.3"
     fast-xml-parser "^5.11.2"
     graceful-fs "^4.2.11"
