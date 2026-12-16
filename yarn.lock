@@ -1322,7 +1322,7 @@
     "@jridgewell/resolve-uri" "^3.1.0"
     "@jridgewell/sourcemap-codec" "^1.4.14"
 
-"@jsforce/jsforce-node@^3.10.25", "@jsforce/jsforce-node@^3.12.0", "@jsforce/jsforce-node@^3.13.4":
+"@jsforce/jsforce-node@^3.12.0", "@jsforce/jsforce-node@^3.13.1", "@jsforce/jsforce-node@^3.13.4":
   version "3.13.4"
   resolved "https://registry.yarnpkg.com/@jsforce/jsforce-node/-/jsforce-node-3.13.4.tgz#4cf089352dae4a2173fd6324d2b60f6391f38f1f"
   integrity sha512-qAaK03OwByrCfSNj4Rz/1kLOZtHFaLujqvlEMCG+I+8ypT3FcBKX/1xNnYCp399ThrmSIyKk+LRwwpCJSXNe1Q==
@@ -1718,10 +1718,10 @@
     node-gyp "^12.1.0"
     proc-log "^6.0.0"
 
-"@oclif/core@5.1.17", "@oclif/core@^5.0.0", "@oclif/core@^5.1.11", "@oclif/core@^5.1.12", "@oclif/core@^5.1.15", "@oclif/core@^5.1.17", "@oclif/core@^5.1.7", "@oclif/core@^5.1.8", "@oclif/core@^5.1.9":
-  version "5.1.17"
-  resolved "https://registry.yarnpkg.com/@oclif/core/-/core-5.1.17.tgz#0adf294475ac7587d6ee26cd42215771abb731f4"
-  integrity sha512-1uljF/F9RWNe1ZM+KKTUzIGmLmfhrfMFw39ZV6OFKKGRIil9HavTlbknhyOw63lGWxdwgEnlcVJlJqF/g9CJ0Q==
+"@oclif/core@5.1.18", "@oclif/core@^5.0.0", "@oclif/core@^5.1.11", "@oclif/core@^5.1.12", "@oclif/core@^5.1.15", "@oclif/core@^5.1.17", "@oclif/core@^5.1.7", "@oclif/core@^5.1.8", "@oclif/core@^5.1.9":
+  version "5.1.18"
+  resolved "https://registry.yarnpkg.com/@oclif/core/-/core-5.1.18.tgz#808caf87e5d8feacf4aa239351ef6a1cd5031c35"
+  integrity sha512-+xOC24L+EkmOD6dag7+8YVwg3gBZMLwGfy5AvUB8u3tCyAy1y4oeg0xRczAHbNHeLdGLhmQNnDX5oBP6a7UHKg==
   dependencies:
     ansi-escapes "^4.3.2"
     ansis "^3.17.0"
@@ -1833,10 +1833,10 @@
     ansi-escapes "^7.3.0"
     inquirer-autocomplete-standalone "^0.8.1"
 
-"@oclif/plugin-update@5.0.18":
-  version "5.0.18"
-  resolved "https://registry.yarnpkg.com/@oclif/plugin-update/-/plugin-update-5.0.18.tgz#1e98369a0c5d78adebaefaa3f36ccf45aa409983"
-  integrity sha512-h2+gXoXD6N+c2c+DARyPwoBRbNTUjPxYqo8EE25N8+I8e3suNT9yUBB/5feAFXf9zdUXUj+06HB/2uRx2u352A==
+"@oclif/plugin-update@5.0.19":
+  version "5.0.19"
+  resolved "https://registry.yarnpkg.com/@oclif/plugin-update/-/plugin-update-5.0.19.tgz#1f601ea7683f1923516d3004e6cfeedea345c7a5"
+  integrity sha512-TJHIBIPPCM5ZhV+G+5vn6fnc5Om5l6XGlI+a4Y6SLFqhqI1hf4CFW/MJxpm3Wh66tz6j3GoWs6c9gzbeuuMM6Q==
   dependencies:
     "@inquirer/select" "^2.5.0"
     "@oclif/core" "^5.1.17"
@@ -2305,23 +2305,23 @@
     o11y "266.24.0"
     o11y_schema "^264.84.0"
 
-"@salesforce/packaging@^5.0.21":
-  version "5.0.26"
-  resolved "https://registry.yarnpkg.com/@salesforce/packaging/-/packaging-5.0.26.tgz#75551a94dfee09176bc4f854b022ef20350bb7ba"
-  integrity sha512-w8X/cRuDQn5liHdsrGo5pMa6RGX0O8kui/ehnfv/+QV1wOnUMT3kDj7Pq5DcWev9BOr7AL2dCD1okuWRNl2fsA==
+"@salesforce/packaging@^5.1.0":
+  version "5.1.1"
+  resolved "https://registry.yarnpkg.com/@salesforce/packaging/-/packaging-5.1.1.tgz#d24a689d54a6bac0104dbcdb9070bb2a59905c64"
+  integrity sha512-q2UY1jooFacCff8HpYC4Ry7af7nM+D5enYUbgS0xCI5EZA76mDKzU5xlkSQNSbs8N+4K3ogBR25NfWXs7XLSnQ==
   dependencies:
-    "@jsforce/jsforce-node" "^3.10.25"
+    "@jsforce/jsforce-node" "^3.13.1"
     "@salesforce/core" "^9.1.10"
     "@salesforce/kit" "^4.0.0"
     "@salesforce/schemas" "^1.10.3"
     "@salesforce/source-deploy-retrieve" "^13.3.1"
-    "@salesforce/ts-types" "^3.2.0"
+    "@salesforce/ts-types" "^3.2.4"
     "@salesforce/types" "^1.9.0"
-    fast-xml-parser "^5.11.2"
+    fast-xml-parser "^5.12.1"
     graphology "^0.26.0"
     graphology-traversal "^0.3.1"
     graphology-types "^0.24.7"
-    jszip "^3.10.1"
+    jszip "^3.10.2"
     object-treeify "^2"
     tinyglobby "^0.2.17"
 
@@ -2349,10 +2349,10 @@
     react "^19.3.1"
     yaml "^2.9.1"
 
-"@salesforce/plugin-apex@4.4.11":
-  version "4.4.11"
-  resolved "https://registry.yarnpkg.com/@salesforce/plugin-apex/-/plugin-apex-4.4.11.tgz#ce0366f5f47aa5597a18151875d557bebefc360a"
-  integrity sha512-FRZODOKzrEePluC+VoTALokSJrKtjqV/+KT1UYcX6JlP4wyNFDK5DYYoglOyZtE2aCjSGgckrg9RdA7qkn1SSg==
+"@salesforce/plugin-apex@4.4.12":
+  version "4.4.12"
+  resolved "https://registry.yarnpkg.com/@salesforce/plugin-apex/-/plugin-apex-4.4.12.tgz#2b6815306252c1ce52b290cfddcb6cdb7b4d6bfa"
+  integrity sha512-PklNNoazQ2K7lqR/diXBfiSYFejs27AHzaKqpj9GiIBnt88JMYo9QRI8eYu0jyhH9RkttcO/mhiL8IgI0ZNmsQ==
   dependencies:
     "@salesforce/apex-node" "^9.1.0"
     "@salesforce/core" "^9.1.10"
@@ -2471,10 +2471,10 @@
     "@salesforce/core" "^9.6.6"
     "@salesforce/sf-plugins-core" "^13.0.14"
 
-"@salesforce/plugin-marketplace@2.0.37":
-  version "2.0.37"
-  resolved "https://registry.yarnpkg.com/@salesforce/plugin-marketplace/-/plugin-marketplace-2.0.37.tgz#b1345c8b40df9ead8854efab78ccdc93133a6b93"
-  integrity sha512-uBfulkXo7SAfzxiBWsgCMmYuJ73be4NCYw/ozPY68Z8QAvn1TfnhWygn9rV9pYkZLL1f5h5+ZM2CW2KAm6Xmsg==
+"@salesforce/plugin-marketplace@2.0.38":
+  version "2.0.38"
+  resolved "https://registry.yarnpkg.com/@salesforce/plugin-marketplace/-/plugin-marketplace-2.0.38.tgz#7870da1193318898318e74091d42b4ee71d6e911"
+  integrity sha512-6ETVYzBd3vTDxWk5ooqq+eOj7H6MWbmUYuSD9bErZm1/6mPuuME8LFhJ/juo182uE122mvK0dTMN+HQ6ylclPQ==
   dependencies:
     "@salesforce/core" "^9.6.6"
     "@salesforce/kit" "^4.0.12"
@@ -2500,15 +2500,15 @@
     open "^11.0.4"
     terminal-link "^3.0.0"
 
-"@salesforce/plugin-packaging@3.0.17":
-  version "3.0.17"
-  resolved "https://registry.yarnpkg.com/@salesforce/plugin-packaging/-/plugin-packaging-3.0.17.tgz#d9663e1d47b16953ce9148768284cfe3804ccfc7"
-  integrity sha512-RAg0YzwNSH9nkCHPt3pkVOUjPsl6AOrUflbxt5CwyF89Zcu+X7ElEH+bHTpYXEf6luzF8x7LLR3HBuJbag32WQ==
+"@salesforce/plugin-packaging@3.1.1":
+  version "3.1.1"
+  resolved "https://registry.yarnpkg.com/@salesforce/plugin-packaging/-/plugin-packaging-3.1.1.tgz#b7c8b13624b637064737f1f70f77b38050b5d599"
+  integrity sha512-F3eS+xE8rig7X74y7ugV4pUdpa5QObMS0q6Aa7zrdejUl6UDwoZ2j06T7+DrCD97an4KBP6v0JYrLekUOs4XQA==
   dependencies:
     "@oclif/core" "^5.0.0"
     "@salesforce/core" "^9.1.9"
     "@salesforce/kit" "^4.0.0"
-    "@salesforce/packaging" "^5.0.21"
+    "@salesforce/packaging" "^5.1.0"
     "@salesforce/sf-plugins-core" "^13.0.4"
     "@salesforce/ts-types" "^3.2.0"
     chalk "^5.6.2"
@@ -2636,10 +2636,10 @@
   resolved "https://registry.yarnpkg.com/@salesforce/schemas/-/schemas-1.10.3.tgz#52c867fdd60679cf216110aa49542b7ad391f5d1"
   integrity sha512-FKfvtrYTcvTXE9advzS25/DEY9yJhEyLvStm++eQFtnAaX1pe4G3oGHgiQ0q55BM5+0AlCh0+0CVtQv1t4oJRA==
 
-"@salesforce/sf-plugins-core@13.0.14", "@salesforce/sf-plugins-core@^13.0.14", "@salesforce/sf-plugins-core@^13.0.4", "@salesforce/sf-plugins-core@^13.0.5", "@salesforce/sf-plugins-core@^13.0.7", "@salesforce/sf-plugins-core@^13.0.8", "@salesforce/sf-plugins-core@^13.0.9":
-  version "13.0.14"
-  resolved "https://registry.yarnpkg.com/@salesforce/sf-plugins-core/-/sf-plugins-core-13.0.14.tgz#86aa66feecce44de480007ad2a4a886ef7ee1b94"
-  integrity sha512-6bGK1kYOsBFJJhQQiQ8Nv0myEieP2qcmLlKj38alU5QIyYikD1nuao0sTuas4YkcB9DbJI3QaS61zgteOZkk0Q==
+"@salesforce/sf-plugins-core@13.0.15", "@salesforce/sf-plugins-core@^13.0.14", "@salesforce/sf-plugins-core@^13.0.4", "@salesforce/sf-plugins-core@^13.0.5", "@salesforce/sf-plugins-core@^13.0.7", "@salesforce/sf-plugins-core@^13.0.8", "@salesforce/sf-plugins-core@^13.0.9":
+  version "13.0.15"
+  resolved "https://registry.yarnpkg.com/@salesforce/sf-plugins-core/-/sf-plugins-core-13.0.15.tgz#5ce75ecb38a62c577ebf05b220d553cec5f75033"
+  integrity sha512-C8v/SIJE9/VYefdR2SwCGGAFDuO3NxyLhra4KIeOoX3tBZZwf1mzIvZhVYilsgmSRj1iGmoJfr/RBComfZkjlw==
   dependencies:
     "@inquirer/confirm" "^6.1.1"
     "@inquirer/password" "^5.1.1"
@@ -6958,7 +6958,7 @@ jszip@3.10.1:
     readable-stream "~2.3.6"
     setimmediate "^1.0.5"
 
-jszip@^3.10.1, jszip@^3.10.2:
+jszip@^3.10.2:
   version "3.10.2"
   resolved "https://registry.yarnpkg.com/jszip/-/jszip-3.10.2.tgz#9fee8cfaaffb601f6c8796ecc522e4f81cbe88bf"
   integrity sha512-3l+rb15IOWtUhU0H5MFqES/T6Kh7abYwjosBey/vD6hDt8zoEffkSC5Ws5SGtgVw3gBx2NEbhTeSW1+kWkpyTQ==
