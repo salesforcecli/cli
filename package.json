@@ -19,7 +19,7 @@
     "/messages",
     "/oclif.manifest.json",
     "/scripts/preinstall.js",
-    "/scripts/strip-effect-payload.js",
+    "/scripts/prune-standalone.js",
     "/theme.json"
   ],
   "keywords": [
@@ -274,7 +274,7 @@
     "preinstall": "node ./scripts/preinstall.js",
     "prepack": "sf-prepack",
     "prepare": "sf-install && yarn compile && yarn lint",
-    "pretarball": "sf-release cli:tarballs:prepare --types && node scripts/strip-effect-payload.js",
+    "pretarball": "sf-release cli:tarballs:prepare --types && node scripts/prune-standalone.js",
     "promote": "oclif promote",
     "promote-dist-tags": "./scripts/promote-dist-tags",
     "promote:verify": "sf-release cli:versions:inspect --channels stable --locations archive --cli sf",
