@@ -15,7 +15,7 @@
  */
 
 import { execSync } from 'node:child_process';
-import { readFile, rm, writeFile } from 'node:fs/promises';
+import { readFile, realpath, rm, writeFile } from 'node:fs/promises';
 import { createRequire } from 'node:module';
 import { join } from 'node:path';
 
@@ -47,7 +47,8 @@ export const bundleCorePlugins = async (stage) => {
   const require = createRequire(import.meta.url);
   const esbuild = require.resolve('esbuild');
   const Arborist = require('@npmcli/arborist');
-  const tree = await new Arborist({ path: stage }).loadActual({ forceActual: true });
+  // Arborist treats a stage reached through a symlink (e.g. /var on macOS) as a link with no dependency edges.
+  const tree = await new Arborist({ path: await realpath(stage) }).loadActual({ forceActual: true });
   const inlined = new Map();
   for (const { name, dir, pjson } of recipes) {
     console.log(`Bundling ${name}@${pjson.version}`);

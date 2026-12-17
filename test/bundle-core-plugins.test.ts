@@ -103,7 +103,7 @@ describe('packaged core plugin bundling', () => {
   it('ships the staged files and pruned manifest in an npm install without modifying the input tree', function () {
     this.timeout(15_000);
     const output = join(stage, 'output');
-    run('pack-npm.js', stage, [output]);
+    expect(run('pack-npm.js', stage, [output])).to.contain('Pruned 3 packages');
     const destination = join(stage, 'consumer');
     execSync('npm install --offline --no-audit --no-fund ./output/sf-fixture-1.0.0.tgz --prefix consumer', {
       cwd: stage,
