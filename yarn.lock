@@ -2719,14 +2719,14 @@
     "@salesforce/ts-types" "^3.0.1"
     debug "^4.4.3"
 
-"@salesforce/plugin-templates@57.10.3":
-  version "57.10.3"
-  resolved "https://registry.yarnpkg.com/@salesforce/plugin-templates/-/plugin-templates-57.10.3.tgz#ea3baee2f8977a1acd714e88533f211956034bdd"
-  integrity sha512-dqCFkHQvQ8p5Q4t9oAZw4EO9/HMAMQ1j5tGws53j831o1xr7Rg5BHX9UGI/XHaYZ8hdUUuQ2Q40x6t9OQxhoNQ==
+"@salesforce/plugin-templates@57.10.5-qa.1":
+  version "57.10.5-qa.1"
+  resolved "https://registry.yarnpkg.com/@salesforce/plugin-templates/-/plugin-templates-57.10.5-qa.1.tgz#5f52c925eb4ff1330789b647920b47ea04e1c6ff"
+  integrity sha512-N6ATtQDWdOm3CiUmKdtLF9wIFpUkG6n2z6JYwIiWOyhx0viOmZl2LvMRjV34i3aKqQpuXPue5sTrw4uNnqDsIg==
   dependencies:
     "@salesforce/core" "^9.6.6"
     "@salesforce/sf-plugins-core" "^13.0.14"
-    "@salesforce/templates" "^67.0.0"
+    "@salesforce/templates" "^67.1.1"
 
 "@salesforce/plugin-trust@4.1.16", "@salesforce/plugin-trust@^4.1.6":
   version "4.1.16"
@@ -2831,10 +2831,10 @@
     o11y_schema "^260.65.0"
     proxy-agent "^8.0.3"
 
-"@salesforce/templates@^67.0.0":
-  version "67.0.0"
-  resolved "https://registry.yarnpkg.com/@salesforce/templates/-/templates-67.0.0.tgz#e4f594af3d527ce0b6818817866073d2f70213d3"
-  integrity sha512-0+xt0ZpVW9r7e0Nrgttq5IbMYwDdn3YK1Ied/CptoAsAm6++o2PGKqomF+evEYxGVyX1vKcP68aSSOlcQq+TZg==
+"@salesforce/templates@^67.1.1":
+  version "67.1.1"
+  resolved "https://registry.yarnpkg.com/@salesforce/templates/-/templates-67.1.1.tgz#38ae0bd58e6ec93fb63a2dee3588da6d7f4135ad"
+  integrity sha512-+dSyTgsssMcfJfkiYspwmru3aUvy0I0Yil0rNkeN5bz0RmpEhf0dXpFu2gsn2UmsJJHtl/zkKb5yDRMA+xHNmQ==
   dependencies:
     "@effect/platform-node" "4.2.0"
     "@salesforce/vscode-i18n" "^66.8.0"
