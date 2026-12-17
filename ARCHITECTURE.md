@@ -20,7 +20,7 @@ The CLI runs `npm run --silent bundle:sf` from the installed plugin in the stagi
 
 For standalone builds, this runs in `pretarball` after oclif installs the production tree from `yarn.lock` and `sf-release` removes non-runtime files. This order preserves generated-project assets like `.d.ts` files when a recipe copies them from `@salesforce/templates` into the plugin. For npm builds, `yarn pack:npm <directory>` uses the aligned tree already included by `npm pack`, stages it separately, and writes the final `.tgz` to `<directory>`. Neither path rewrites the checkout's installed plugin.
 
-Use the `.tgz` from `pack:npm` to test npm installs. The current npm release workflow still publishes from the checkout; it must publish this artifact instead before shipping npm builds with inlined plugins.
+Use the `.tgz` from `pack:npm` to test npm installs. The npm release workflow publishes that same artifact. Packaging runs without npm publishing credentials; only the publish job has access to the GitHub OIDC token for npm trusted publishing.
 
 #### Compare and test packaged plugins
 

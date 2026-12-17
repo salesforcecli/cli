@@ -50,18 +50,73 @@ jobs:
           STEPS_RELEASE_CHANNEL_GROUP1: ${{ steps.release-channel.outputs.group1 }}
           STEPS_S3_RELEASE_CHANNEL_S3_CHANNEL: ${{ steps.s3-release-channel.outputs.s3-channel }}
 
+  npm-pack:
+    needs: [get-channel]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.release.tag_name }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ vars.NODE_VERSION_OVERRIDE || 'lts/*' }}
+          cache: yarn
+      - uses: salesforcecli/github-workflows/.github/actions/yarnInstallWithRetries@main
+      - name: Check dependencies before packing
+        run: |
+          if [[ -n $(npm ls --depth=99 --parseable chalk@5.6.1) ]]; then
+            echo 'Blocked vulnerable dependency: chalk@5.6.1'
+            exit 1
+          fi
+          if grep -rq --include='*.js' '_0x112fa8' .; then
+            echo 'Found blocked JavaScript signature: _0x112fa8'
+            exit 1
+          fi
+      - name: Pack npm artifact
+        env:
+          RELEASE_VERSION: ${{ github.event.release.tag_name }}
+        run: |
+          test "$(node -p 'require("./package.json").version')" = "$RELEASE_VERSION"
+          yarn pack:npm "$RUNNER_TEMP/npm-artifact"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: npm-artifact
+          path: ${{ runner.temp }}/npm-artifact/*.tgz
+          if-no-files-found: error
+          compression-level: 0
+
   npm-release:
+    needs: [get-channel, npm-pack]
+    runs-on: ubuntu-latest
     permissions:
       id-token: write
       contents: read
-    uses: salesforcecli/github-workflows/.github/workflows/npmPublish.yml@main
-    needs: [get-channel]
-    secrets: inherit
-    with:
-      trustedPublishing: true
-      tag: ${{ needs.get-channel.outputs.channel }}
-      githubTag: ${{ github.event.release.tag_name }}
-      nodeVersion: ${{ vars.NODE_VERSION_OVERRIDE || 'lts/*' }}
+    steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ vars.NODE_VERSION_OVERRIDE || 'lts/*' }}
+          registry-url: https://registry.npmjs.org
+      # The npm trusted publisher still points to create-cli-release.yml. No npm token is needed.
+      - run: npm install -g npm@latest
+      - uses: actions/download-artifact@v4
+        with:
+          name: npm-artifact
+          path: npm-artifact
+      - name: Publish staged tarball using npm trusted publishing
+        env:
+          CHANNEL: ${{ needs.get-channel.outputs.channel }}
+        run: npm publish ./npm-artifact/*.tgz --access public --tag "$CHANNEL" --ignore-scripts
+      - name: Wait for npm package availability
+        uses: salesforcecli/github-workflows/.github/actions/retry@main
+        env:
+          RELEASE_VERSION: ${{ github.event.release.tag_name }}
+        with:
+          command: npm view "@salesforce/cli@$RELEASE_VERSION" version
+          retry_on: error
+          max_attempts: 5
+          retry_wait_seconds: 30
 
   pack-verify-upload-tarballs:
     needs: [get-channel, npm-release]
