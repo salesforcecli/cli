@@ -10,6 +10,24 @@ We write most of our business logic inside of NPM libraries that plugins can con
 
 ![sf plugins and dependencies](images/sf-plugins-and-deps.jpg 'Salesforce CLI Plugins and Dependencies')
 
+### Opt in to bundling during CLI packaging
+
+A core plugin opts in by publishing a `scripts.bundle:sf` entry and its recipe in its npm package. `sf` discovers recipes from installed packages in `oclif.plugins`, not from plugin repositories or from the JIT, user, or development plugin lists. The plugin's own npm package remains runnable without bundling.
+
+For example, `@salesforce/plugin-templates` can publish `"bundle:sf": "node ./scripts/bundle-sf.mjs"` and include `/scripts/bundle-sf.mjs` in `files`. Its recipe can inline `@salesforce/templates` and Effect, but must still ship the generator assets at the paths used at runtime. Keep externally loaded packages as runtime dependencies. Preserve license notices, command paths, hooks, exports, and messages.
+
+The CLI runs `npm run --silent bundle:sf` from the installed plugin in the staging tree and passes `SF_ESBUILD_PATH`, the absolute path to its build-time esbuild module. The recipe updates the staged plugin's files and writes only `{"inlinedDependencies":["@salesforce/templates"]}` (or an empty list) to stdout. Send logs to stderr. Report only direct runtime dependencies fully replaced by the output; leave package manifests and `node_modules` to the CLI. The CLI drops those dependency declarations from the staged manifest and only prunes installed packages that no remaining runtime dependency uses. The recipe doesn't need a compiler or development dependencies from the plugin.
+
+For standalone builds, this runs in `pretarball` after oclif installs the production tree from `yarn.lock` and `sf-release` removes non-runtime files. This order preserves generated-project assets like `.d.ts` files when a recipe copies them from `@salesforce/templates` into the plugin. For npm builds, `yarn pack:npm <directory>` uses the aligned tree already included by `npm pack`, stages it separately, and writes the final `.tgz` to `<directory>`. Neither path rewrites the checkout's installed plugin.
+
+Use the `.tgz` from `pack:npm` to test npm installs. The current npm release workflow still publishes from the checkout; it must publish this artifact instead before shipping npm builds with inlined plugins.
+
+#### Compare and test packaged plugins
+
+Use the exact same pinned plugin versions, CLI commit, lockfile, OS/architecture, Node, and packaging commands for both builds. Set `SF_SKIP_PLUGIN_BUNDLING=1` only for the baseline. Compare compressed bytes for each artifact format and unpacked file bytes; check that the inlined packages are absent only when no other package uses them. For npm, install the local `.tgz` into a clean prefix. For standalone, extract the tarball and run its own `bin/sf`.
+
+In the matching plugin checkout, run `TESTKIT_EXECUTABLE_PATH=/absolute/path/to/packaged/sf yarn test:nuts` separately against the baseline and bundled artifacts. Don't link or install the plugin into those CLIs. For templates, verify `sf plugins --core` reports the exact pinned version, and cover command help and generation with default and custom templates. Record artifact sizes, NUT counts, and any skipped cases.
+
 ## Typical Salesforce Plugin
 
 Plugins are npm packages written in Typescript and are hosted in the public npm registry. These are the dependencies that are typical amongst all Salesforce plugins:
