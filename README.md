@@ -25,7 +25,7 @@ $ npm install -g @salesforce/cli
 $ sf COMMAND
 running command...
 $ sf (--version|-v)
-@salesforce/cli/2.163.4 linux-x64 node-v26.15.0
+@salesforce/cli/2.164.0 linux-x64 node-v26.15.0
 $ sf --help [COMMAND]
 USAGE
   $ sf COMMAND
@@ -5914,7 +5914,7 @@ EXAMPLES
     $ sf org assign permset --name DreamHouse --on-behalf-of user1@my.org --on-behalf-of user2 --on-behalf-of user
 ```
 
-_See code: [@salesforce/plugin-user](https://github.com/salesforcecli/plugin-user/blob/6.1.5/src/commands/org/assign/permset.ts)_
+_See code: [@salesforce/plugin-user](https://github.com/salesforcecli/plugin-user/blob/6.1.6/src/commands/org/assign/permset.ts)_
 
 ## `sf org assign permsetlicense`
 
@@ -5961,7 +5961,7 @@ EXAMPLES
       user3
 ```
 
-_See code: [@salesforce/plugin-user](https://github.com/salesforcecli/plugin-user/blob/6.1.5/src/commands/org/assign/permsetlicense.ts)_
+_See code: [@salesforce/plugin-user](https://github.com/salesforcecli/plugin-user/blob/6.1.6/src/commands/org/assign/permsetlicense.ts)_
 
 ## `sf org auth show-access-token`
 
@@ -6004,7 +6004,7 @@ EXAMPLES
     $ sf org auth show-access-token --target-org my-org --json
 ```
 
-_See code: [@salesforce/plugin-org](https://github.com/salesforcecli/plugin-org/blob/7.0.29/src/commands/org/auth/show-access-token.ts)_
+_See code: [@salesforce/plugin-org](https://github.com/salesforcecli/plugin-org/blob/7.0.31/src/commands/org/auth/show-access-token.ts)_
 
 ## `sf org auth show-sfdx-auth-url`
 
@@ -6048,7 +6048,7 @@ EXAMPLES
     $ sf org auth show-sfdx-auth-url --target-org my-org --json
 ```
 
-_See code: [@salesforce/plugin-org](https://github.com/salesforcecli/plugin-org/blob/7.0.29/src/commands/org/auth/show-sfdx-auth-url.ts)_
+_See code: [@salesforce/plugin-org](https://github.com/salesforcecli/plugin-org/blob/7.0.31/src/commands/org/auth/show-sfdx-auth-url.ts)_
 
 ## `sf org auth show-user-password`
 
@@ -6095,7 +6095,7 @@ EXAMPLES
     $ sf org auth show-user-password --target-org my-org --json
 ```
 
-_See code: [@salesforce/plugin-org](https://github.com/salesforcecli/plugin-org/blob/7.0.29/src/commands/org/auth/show-user-password.ts)_
+_See code: [@salesforce/plugin-org](https://github.com/salesforcecli/plugin-org/blob/7.0.31/src/commands/org/auth/show-user-password.ts)_
 
 ## `sf org create agent-user`
 
@@ -6173,7 +6173,7 @@ FLAG DESCRIPTIONS
     "agent.user.<GUID>@your-org-domain.com".
 ```
 
-_See code: [@salesforce/plugin-org](https://github.com/salesforcecli/plugin-org/blob/7.0.29/src/commands/org/create/agent-user.ts)_
+_See code: [@salesforce/plugin-org](https://github.com/salesforcecli/plugin-org/blob/7.0.31/src/commands/org/create/agent-user.ts)_
 
 ## `sf org create sandbox`
 
@@ -6307,7 +6307,7 @@ FLAG DESCRIPTIONS
     You can specify either --source-sandbox-name or --source-id when cloning an existing sandbox, but not both.
 ```
 
-_See code: [@salesforce/plugin-org](https://github.com/salesforcecli/plugin-org/blob/7.0.29/src/commands/org/create/sandbox.ts)_
+_See code: [@salesforce/plugin-org](https://github.com/salesforcecli/plugin-org/blob/7.0.31/src/commands/org/create/sandbox.ts)_
 
 ## `sf org create scratch`
 
@@ -6317,8 +6317,9 @@ Create a scratch org.
 USAGE
   $ sf org create scratch -v <value> [--json] [--flags-dir <value>] [-a <value>] [--async] [-d] [-f <value>] [-c] [-e
     developer|enterprise|group|professional|partner-developer|partner-enterprise|partner-group|partner-professional | -s
-    <value> | --source-org <value>] [-m] [-y <days>] [-w <minutes>] [--api-version <value>] [-i <value>] [-t]
-    [--username <value>] [--description <value>] [--name <value>] [--release preview|previous] [--admin-email <value>]
+    <value> | --source-org <value>] [--configuration-bundle <value> |  | ] [-m] [-y <days>] [-w <minutes>]
+    [--api-version <value>] [-i <value>] [-t] [--username <value>] [--description <value>] [--name <value>] [--release
+    preview|previous] [--admin-email <value>]
 
 FLAGS
   -a, --alias=<value>            Alias for the scratch org.
@@ -6338,24 +6339,26 @@ PACKAGING FLAGS
   -m, --no-namespace  Create the scratch org with no namespace, even if the Dev Hub has a namespace.
 
 DEFINITION FILE OVERRIDE FLAGS
-  -e, --edition=<option>     Salesforce edition of the scratch org. Overrides the value of the "edition" option in the
-                             definition file, if set.
-                             <options: developer|enterprise|group|professional|partner-developer|partner-enterprise|part
-                             ner-group|partner-professional>
-  -s, --snapshot=<value>     Name of the snapshot to use when creating this scratch org. Overrides the value of the
-                             "snapshot" option in the defintion file, if set.
-      --admin-email=<value>  Email address that will be applied to the org's admin user. Overrides the value of the
-                             "adminEmail" option in the definition file, if set.
-      --description=<value>  Description of the scratch org in the Dev Hub. Overrides the value of the "description"
-                             option in the definition file, if set.
-      --name=<value>         Name of the org, such as "Acme Company". Overrides the value of the "orgName" option in the
-                             definition file, if set.
-      --release=<option>     Release of the scratch org as compared to the Dev Hub release.
-                             <options: preview|previous>
-      --source-org=<value>   15-character ID of the org shape that the new scratch org is based on. Overrides the value
-                             of the "sourceOrg" option in the definition file, if set.
-      --username=<value>     Username of the scratch org admin user. Overrides the value of the "username" option in the
-                             definition file, if set.
+  -e, --edition=<option>              Salesforce edition of the scratch org. Overrides the value of the "edition" option
+                                      in the definition file, if set.
+                                      <options: developer|enterprise|group|professional|partner-developer|partner-enterp
+                                      rise|partner-group|partner-professional>
+  -s, --snapshot=<value>              Name of the snapshot to use when creating this scratch org. Overrides the value of
+                                      the "snapshot" option in the defintion file, if set.
+      --admin-email=<value>           Email address that will be applied to the org's admin user. Overrides the value of
+                                      the "adminEmail" option in the definition file, if set.
+      --configuration-bundle=<value>  Configuration bundle to apply to the scratch org. Overrides the value of the
+                                      "configurationBundle" option in the definition file, if set.
+      --description=<value>           Description of the scratch org in the Dev Hub. Overrides the value of the
+                                      "description" option in the definition file, if set.
+      --name=<value>                  Name of the org, such as "Acme Company". Overrides the value of the "orgName"
+                                      option in the definition file, if set.
+      --release=<option>              Release of the scratch org as compared to the Dev Hub release.
+                                      <options: preview|previous>
+      --source-org=<value>            15-character ID of the org shape that the new scratch org is based on. Overrides
+                                      the value of the "sourceOrg" option in the definition file, if set.
+      --username=<value>              Username of the scratch org admin user. Overrides the value of the "username"
+                                      option in the definition file, if set.
 
 GLOBAL FLAGS
   --flags-dir=<value>  Import flag values from a directory.
@@ -6407,6 +6410,11 @@ EXAMPLES
   Create a preview Enterprise edition scratch org; for use only during Salesforce release transition periods:
 
     $ sf org create scratch --edition enterprise --alias my-scratch-org --target-dev-hub MyHub --release preview
+
+  Create a Developer edition scratch org with the SSOT configuration bundle:
+
+    $ sf org create scratch --edition developer --configuration-bundle SSOT --alias my-scratch-org --target-dev-hub \
+      MyHub
 
   Create a scratch org from a snapshot called "NightlyBranch"; be sure you specify the same Dev Hub org associated
   with the snapshot. We recommend you increase the --wait time because creating a scratch org from a snapshot can take
@@ -6467,6 +6475,18 @@ FLAG DESCRIPTIONS
     The command immediately displays the job ID and returns control of the terminal to you. This way, you can continue
     to use the CLI. To resume the scratch org creation, run "sf org resume scratch".
 
+  --configuration-bundle=<value>
+
+    Configuration bundle to apply to the scratch org. Overrides the value of the "configurationBundle" option in the
+    definition file, if set.
+
+    Currently supported value: SSOT. The value isn't case sensitive.
+
+    A configuration bundle requires the Developer or Enterprise edition, set with --edition or in the definition file.
+    You can't combine it with --snapshot, --source-org, a template, or sample data (hasSampleData set to true).
+
+    You can also use the flag name --config-bundle.
+
   --release=preview|previous  Release of the scratch org as compared to the Dev Hub release.
 
     By default, scratch orgs are on the same release as the Dev Hub. During Salesforce release transition periods, you
@@ -6489,7 +6509,7 @@ FLAG DESCRIPTIONS
     Omit this flag to have Salesforce generate a unique username for your org.
 ```
 
-_See code: [@salesforce/plugin-org](https://github.com/salesforcecli/plugin-org/blob/7.0.29/src/commands/org/create/scratch.ts)_
+_See code: [@salesforce/plugin-org](https://github.com/salesforcecli/plugin-org/blob/7.0.31/src/commands/org/create/scratch.ts)_
 
 ## `sf org create user`
 
@@ -6594,7 +6614,7 @@ FLAG DESCRIPTIONS
     might be different than what you specify in the definition file.
 ```
 
-_See code: [@salesforce/plugin-user](https://github.com/salesforcecli/plugin-user/blob/6.1.5/src/commands/org/create/user.ts)_
+_See code: [@salesforce/plugin-user](https://github.com/salesforcecli/plugin-user/blob/6.1.6/src/commands/org/create/user.ts)_
 
 ## `sf org delete sandbox`
 
@@ -6640,7 +6660,7 @@ EXAMPLES
     $ sf org delete sandbox --target-org my-sandbox --no-prompt
 ```
 
-_See code: [@salesforce/plugin-org](https://github.com/salesforcecli/plugin-org/blob/7.0.29/src/commands/org/delete/sandbox.ts)_
+_See code: [@salesforce/plugin-org](https://github.com/salesforcecli/plugin-org/blob/7.0.31/src/commands/org/delete/sandbox.ts)_
 
 ## `sf org delete scratch`
 
@@ -6684,7 +6704,7 @@ EXAMPLES
     $ sf org delete scratch --target-org my-scratch-org --no-prompt
 ```
 
-_See code: [@salesforce/plugin-org](https://github.com/salesforcecli/plugin-org/blob/7.0.29/src/commands/org/delete/scratch.ts)_
+_See code: [@salesforce/plugin-org](https://github.com/salesforcecli/plugin-org/blob/7.0.31/src/commands/org/delete/scratch.ts)_
 
 ## `sf org disable tracking`
 
@@ -6723,7 +6743,7 @@ EXAMPLES
     $ sf org disable tracking
 ```
 
-_See code: [@salesforce/plugin-org](https://github.com/salesforcecli/plugin-org/blob/7.0.29/src/commands/org/disable/tracking.ts)_
+_See code: [@salesforce/plugin-org](https://github.com/salesforcecli/plugin-org/blob/7.0.31/src/commands/org/disable/tracking.ts)_
 
 ## `sf org display`
 
@@ -6768,7 +6788,7 @@ EXAMPLES
     $ sf org display --target-org TestOrg1 --verbose
 ```
 
-_See code: [@salesforce/plugin-org](https://github.com/salesforcecli/plugin-org/blob/7.0.29/src/commands/org/display.ts)_
+_See code: [@salesforce/plugin-org](https://github.com/salesforcecli/plugin-org/blob/7.0.31/src/commands/org/display.ts)_
 
 ## `sf org display user`
 
@@ -6806,7 +6826,7 @@ EXAMPLES
     $ sf org display user --target-org me@my.org --json
 ```
 
-_See code: [@salesforce/plugin-user](https://github.com/salesforcecli/plugin-user/blob/6.1.5/src/commands/org/display/user.ts)_
+_See code: [@salesforce/plugin-user](https://github.com/salesforcecli/plugin-user/blob/6.1.6/src/commands/org/display/user.ts)_
 
 ## `sf org enable tracking`
 
@@ -6848,7 +6868,7 @@ EXAMPLES
     $ sf org enable tracking
 ```
 
-_See code: [@salesforce/plugin-org](https://github.com/salesforcecli/plugin-org/blob/7.0.29/src/commands/org/enable/tracking.ts)_
+_See code: [@salesforce/plugin-org](https://github.com/salesforcecli/plugin-org/blob/7.0.31/src/commands/org/enable/tracking.ts)_
 
 ## `sf org generate password`
 
@@ -6914,7 +6934,7 @@ EXAMPLES
     $ sf org generate password --on-behalf-of user1@my.org --on-behalf-of user2@my.org --on-behalf-of user3@my.org
 ```
 
-_See code: [@salesforce/plugin-user](https://github.com/salesforcecli/plugin-user/blob/6.1.5/src/commands/org/generate/password.ts)_
+_See code: [@salesforce/plugin-user](https://github.com/salesforcecli/plugin-user/blob/6.1.6/src/commands/org/generate/password.ts)_
 
 ## `sf org list`
 
@@ -6953,7 +6973,7 @@ EXAMPLES
     $ sf org list --clean
 ```
 
-_See code: [@salesforce/plugin-org](https://github.com/salesforcecli/plugin-org/blob/7.0.29/src/commands/org/list.ts)_
+_See code: [@salesforce/plugin-org](https://github.com/salesforcecli/plugin-org/blob/7.0.31/src/commands/org/list.ts)_
 
 ## `sf org list auth`
 
@@ -7025,7 +7045,7 @@ EXAMPLES
     $ sf org list limits --target-org my-scratch-org
 ```
 
-_See code: [@salesforce/plugin-limits](https://github.com/salesforcecli/plugin-limits/blob/4.0.9/src/commands/org/list/limits.ts)_
+_See code: [@salesforce/plugin-limits](https://github.com/salesforcecli/plugin-limits/blob/4.0.10/src/commands/org/list/limits.ts)_
 
 ## `sf org list metadata`
 
@@ -7092,7 +7112,7 @@ FLAG DESCRIPTIONS
     Examples of metadata types that use folders are Dashboard, Document, EmailTemplate, and Report.
 ```
 
-_See code: [@salesforce/plugin-org](https://github.com/salesforcecli/plugin-org/blob/7.0.29/src/commands/org/list/metadata.ts)_
+_See code: [@salesforce/plugin-org](https://github.com/salesforcecli/plugin-org/blob/7.0.31/src/commands/org/list/metadata.ts)_
 
 ## `sf org list metadata-types`
 
@@ -7147,7 +7167,7 @@ FLAG DESCRIPTIONS
     Override the api version used for api requests made by this command
 ```
 
-_See code: [@salesforce/plugin-org](https://github.com/salesforcecli/plugin-org/blob/7.0.29/src/commands/org/list/metadata-types.ts)_
+_See code: [@salesforce/plugin-org](https://github.com/salesforcecli/plugin-org/blob/7.0.31/src/commands/org/list/metadata-types.ts)_
 
 ## `sf org list sobject record-counts`
 
@@ -7193,7 +7213,7 @@ EXAMPLES
     $ sf org list sobject record-counts --sobject Account --sobject Lead --target-org my-scratch-org
 ```
 
-_See code: [@salesforce/plugin-limits](https://github.com/salesforcecli/plugin-limits/blob/4.0.9/src/commands/org/list/sobject/record-counts.ts)_
+_See code: [@salesforce/plugin-limits](https://github.com/salesforcecli/plugin-limits/blob/4.0.10/src/commands/org/list/sobject/record-counts.ts)_
 
 ## `sf org list users`
 
@@ -7231,7 +7251,7 @@ EXAMPLES
     $ sf org list users --target-org me@my.org
 ```
 
-_See code: [@salesforce/plugin-user](https://github.com/salesforcecli/plugin-user/blob/6.1.5/src/commands/org/list/users.ts)_
+_See code: [@salesforce/plugin-user](https://github.com/salesforcecli/plugin-user/blob/6.1.6/src/commands/org/list/users.ts)_
 
 ## `sf org login access-token`
 
@@ -7729,7 +7749,7 @@ EXAMPLES
     $ sf org open --source-file force-app/main/default/bots/Coral_Cloud_Agent/Coral_Cloud_Agent.bot-meta.xml
 ```
 
-_See code: [@salesforce/plugin-org](https://github.com/salesforcecli/plugin-org/blob/7.0.29/src/commands/org/open.ts)_
+_See code: [@salesforce/plugin-org](https://github.com/salesforcecli/plugin-org/blob/7.0.31/src/commands/org/open.ts)_
 
 ## `sf org open agent`
 
@@ -7793,7 +7813,7 @@ EXAMPLES
     $ sf org open agent --authoring-bundle Coral_Cloud_Agent --version 1
 ```
 
-_See code: [@salesforce/plugin-org](https://github.com/salesforcecli/plugin-org/blob/7.0.29/src/commands/org/open/agent.ts)_
+_See code: [@salesforce/plugin-org](https://github.com/salesforcecli/plugin-org/blob/7.0.31/src/commands/org/open/agent.ts)_
 
 ## `sf org open authoring-bundle`
 
@@ -7839,7 +7859,7 @@ EXAMPLES
     $ sf org open authoring-bundle --target-org MyTestOrg1 --browser firefox
 ```
 
-_See code: [@salesforce/plugin-org](https://github.com/salesforcecli/plugin-org/blob/7.0.29/src/commands/org/open/authoring-bundle.ts)_
+_See code: [@salesforce/plugin-org](https://github.com/salesforcecli/plugin-org/blob/7.0.31/src/commands/org/open/authoring-bundle.ts)_
 
 ## `sf org refresh sandbox`
 
@@ -7942,7 +7962,7 @@ FLAG DESCRIPTIONS
     You can specify either --source-sandbox-name or --source-id when refreshing an existing sandbox, but not both.
 ```
 
-_See code: [@salesforce/plugin-org](https://github.com/salesforcecli/plugin-org/blob/7.0.29/src/commands/org/refresh/sandbox.ts)_
+_See code: [@salesforce/plugin-org](https://github.com/salesforcecli/plugin-org/blob/7.0.31/src/commands/org/refresh/sandbox.ts)_
 
 ## `sf org resume sandbox`
 
@@ -8005,7 +8025,7 @@ FLAG DESCRIPTIONS
     returns the job ID. To resume checking the sandbox creation, rerun this command.
 ```
 
-_See code: [@salesforce/plugin-org](https://github.com/salesforcecli/plugin-org/blob/7.0.29/src/commands/org/resume/sandbox.ts)_
+_See code: [@salesforce/plugin-org](https://github.com/salesforcecli/plugin-org/blob/7.0.31/src/commands/org/resume/sandbox.ts)_
 
 ## `sf org resume scratch`
 
@@ -8058,7 +8078,7 @@ FLAG DESCRIPTIONS
     returns the job ID. To resume checking the scratch creation, rerun this command.
 ```
 
-_See code: [@salesforce/plugin-org](https://github.com/salesforcecli/plugin-org/blob/7.0.29/src/commands/org/resume/scratch.ts)_
+_See code: [@salesforce/plugin-org](https://github.com/salesforcecli/plugin-org/blob/7.0.31/src/commands/org/resume/scratch.ts)_
 
 ## `sf package convert`
 
@@ -10160,7 +10180,7 @@ FLAG DESCRIPTIONS
     If you specify this flag, don’t specify --metadata or --source-dir.
 ```
 
-_See code: [@salesforce/plugin-deploy-retrieve](https://github.com/salesforcecli/plugin-deploy-retrieve/blob/4.4.15/src/commands/project/convert/mdapi.ts)_
+_See code: [@salesforce/plugin-deploy-retrieve](https://github.com/salesforcecli/plugin-deploy-retrieve/blob/4.4.16/src/commands/project/convert/mdapi.ts)_
 
 ## `sf project convert source`
 
@@ -10233,7 +10253,7 @@ FLAG DESCRIPTIONS
     Override the api version used for api requests made by this command
 ```
 
-_See code: [@salesforce/plugin-deploy-retrieve](https://github.com/salesforcecli/plugin-deploy-retrieve/blob/4.4.15/src/commands/project/convert/source.ts)_
+_See code: [@salesforce/plugin-deploy-retrieve](https://github.com/salesforcecli/plugin-deploy-retrieve/blob/4.4.16/src/commands/project/convert/source.ts)_
 
 ## `sf project convert source-behavior`
 
@@ -10292,7 +10312,7 @@ EXAMPLES
     $ sf project convert source-behavior --behavior decomposePermissionSetBeta --dry-run --preserve-temp-dir
 ```
 
-_See code: [@salesforce/plugin-deploy-retrieve](https://github.com/salesforcecli/plugin-deploy-retrieve/blob/4.4.15/src/commands/project/convert/source-behavior.ts)_
+_See code: [@salesforce/plugin-deploy-retrieve](https://github.com/salesforcecli/plugin-deploy-retrieve/blob/4.4.16/src/commands/project/convert/source-behavior.ts)_
 
 ## `sf project delete source`
 
@@ -10445,7 +10465,7 @@ FLAG DESCRIPTIONS
     - Separate the test names with spaces: --tests Test1 Test2 "Test With Space"
 ```
 
-_See code: [@salesforce/plugin-deploy-retrieve](https://github.com/salesforcecli/plugin-deploy-retrieve/blob/4.4.15/src/commands/project/delete/source.ts)_
+_See code: [@salesforce/plugin-deploy-retrieve](https://github.com/salesforcecli/plugin-deploy-retrieve/blob/4.4.16/src/commands/project/delete/source.ts)_
 
 ## `sf project delete tracking`
 
@@ -10482,7 +10502,7 @@ EXAMPLES
     $ sf project delete tracking --target-org my-scratch
 ```
 
-_See code: [@salesforce/plugin-deploy-retrieve](https://github.com/salesforcecli/plugin-deploy-retrieve/blob/4.4.15/src/commands/project/delete/tracking.ts)_
+_See code: [@salesforce/plugin-deploy-retrieve](https://github.com/salesforcecli/plugin-deploy-retrieve/blob/4.4.16/src/commands/project/delete/tracking.ts)_
 
 ## `sf project deploy cancel`
 
@@ -10554,7 +10574,7 @@ FLAG DESCRIPTIONS
     project deploy report".
 ```
 
-_See code: [@salesforce/plugin-deploy-retrieve](https://github.com/salesforcecli/plugin-deploy-retrieve/blob/4.4.15/src/commands/project/deploy/cancel.ts)_
+_See code: [@salesforce/plugin-deploy-retrieve](https://github.com/salesforcecli/plugin-deploy-retrieve/blob/4.4.16/src/commands/project/deploy/cancel.ts)_
 
 ## `sf project deploy preview`
 
@@ -10637,7 +10657,7 @@ FLAG DESCRIPTIONS
     All child components are included. If you specify this flag, don’t specify --metadata or --source-dir.
 ```
 
-_See code: [@salesforce/plugin-deploy-retrieve](https://github.com/salesforcecli/plugin-deploy-retrieve/blob/4.4.15/src/commands/project/deploy/preview.ts)_
+_See code: [@salesforce/plugin-deploy-retrieve](https://github.com/salesforcecli/plugin-deploy-retrieve/blob/4.4.16/src/commands/project/deploy/preview.ts)_
 
 ## `sf project deploy quick`
 
@@ -10730,7 +10750,7 @@ ERROR CODES
   Canceling (69)         The deploy is being canceled.
 ```
 
-_See code: [@salesforce/plugin-deploy-retrieve](https://github.com/salesforcecli/plugin-deploy-retrieve/blob/4.4.15/src/commands/project/deploy/quick.ts)_
+_See code: [@salesforce/plugin-deploy-retrieve](https://github.com/salesforcecli/plugin-deploy-retrieve/blob/4.4.16/src/commands/project/deploy/quick.ts)_
 
 ## `sf project deploy report`
 
@@ -10822,7 +10842,7 @@ FLAG DESCRIPTIONS
     --coverage-formatters lcov --coverage-formatters clover
 ```
 
-_See code: [@salesforce/plugin-deploy-retrieve](https://github.com/salesforcecli/plugin-deploy-retrieve/blob/4.4.15/src/commands/project/deploy/report.ts)_
+_See code: [@salesforce/plugin-deploy-retrieve](https://github.com/salesforcecli/plugin-deploy-retrieve/blob/4.4.16/src/commands/project/deploy/report.ts)_
 
 ## `sf project deploy resume`
 
@@ -10919,7 +10939,7 @@ ERROR CODES
   Canceling (69)         The deploy is being canceled.
 ```
 
-_See code: [@salesforce/plugin-deploy-retrieve](https://github.com/salesforcecli/plugin-deploy-retrieve/blob/4.4.15/src/commands/project/deploy/resume.ts)_
+_See code: [@salesforce/plugin-deploy-retrieve](https://github.com/salesforcecli/plugin-deploy-retrieve/blob/4.4.16/src/commands/project/deploy/resume.ts)_
 
 ## `sf project deploy start`
 
@@ -11194,7 +11214,7 @@ ERROR CODES
   Canceling (69)         The deploy is being canceled.
 ```
 
-_See code: [@salesforce/plugin-deploy-retrieve](https://github.com/salesforcecli/plugin-deploy-retrieve/blob/4.4.15/src/commands/project/deploy/start.ts)_
+_See code: [@salesforce/plugin-deploy-retrieve](https://github.com/salesforcecli/plugin-deploy-retrieve/blob/4.4.16/src/commands/project/deploy/start.ts)_
 
 ## `sf project deploy validate`
 
@@ -11407,7 +11427,7 @@ ERROR CODES
   Canceling (69)         The deploy is being canceled.
 ```
 
-_See code: [@salesforce/plugin-deploy-retrieve](https://github.com/salesforcecli/plugin-deploy-retrieve/blob/4.4.15/src/commands/project/deploy/validate.ts)_
+_See code: [@salesforce/plugin-deploy-retrieve](https://github.com/salesforcecli/plugin-deploy-retrieve/blob/4.4.16/src/commands/project/deploy/validate.ts)_
 
 ## `sf project generate manifest`
 
@@ -11503,7 +11523,7 @@ EXAMPLES
     $ sf project generate manifest --from-org test@myorg.com --excluded-metadata StandardValueSet
 ```
 
-_See code: [@salesforce/plugin-deploy-retrieve](https://github.com/salesforcecli/plugin-deploy-retrieve/blob/4.4.15/src/commands/project/generate/manifest.ts)_
+_See code: [@salesforce/plugin-deploy-retrieve](https://github.com/salesforcecli/plugin-deploy-retrieve/blob/4.4.16/src/commands/project/generate/manifest.ts)_
 
 ## `sf project list ignored`
 
@@ -11545,7 +11565,7 @@ EXAMPLES
     $ sf project list ignored --source-dir package.xml
 ```
 
-_See code: [@salesforce/plugin-deploy-retrieve](https://github.com/salesforcecli/plugin-deploy-retrieve/blob/4.4.15/src/commands/project/list/ignored.ts)_
+_See code: [@salesforce/plugin-deploy-retrieve](https://github.com/salesforcecli/plugin-deploy-retrieve/blob/4.4.16/src/commands/project/list/ignored.ts)_
 
 ## `sf project reset tracking`
 
@@ -11594,7 +11614,7 @@ EXAMPLES
     $ sf project reset tracking --revision 30
 ```
 
-_See code: [@salesforce/plugin-deploy-retrieve](https://github.com/salesforcecli/plugin-deploy-retrieve/blob/4.4.15/src/commands/project/reset/tracking.ts)_
+_See code: [@salesforce/plugin-deploy-retrieve](https://github.com/salesforcecli/plugin-deploy-retrieve/blob/4.4.16/src/commands/project/reset/tracking.ts)_
 
 ## `sf project retrieve preview`
 
@@ -11648,7 +11668,7 @@ FLAG DESCRIPTIONS
     production orgs.
 ```
 
-_See code: [@salesforce/plugin-deploy-retrieve](https://github.com/salesforcecli/plugin-deploy-retrieve/blob/4.4.15/src/commands/project/retrieve/preview.ts)_
+_See code: [@salesforce/plugin-deploy-retrieve](https://github.com/salesforcecli/plugin-deploy-retrieve/blob/4.4.16/src/commands/project/retrieve/preview.ts)_
 
 ## `sf project retrieve start`
 
@@ -11841,7 +11861,7 @@ ENVIRONMENT VARIABLES
   SF_USE_PROGRESS_BAR  Set to false to disable the progress bar when running the metadata deploy command.
 ```
 
-_See code: [@salesforce/plugin-deploy-retrieve](https://github.com/salesforcecli/plugin-deploy-retrieve/blob/4.4.15/src/commands/project/retrieve/start.ts)_
+_See code: [@salesforce/plugin-deploy-retrieve](https://github.com/salesforcecli/plugin-deploy-retrieve/blob/4.4.16/src/commands/project/retrieve/start.ts)_
 
 ## `sf schema generate field`
 
@@ -11895,7 +11915,7 @@ FLAG DESCRIPTIONS
     If you don't specify this flag, the command prompts you to choose from your local objects.
 ```
 
-_See code: [@salesforce/plugin-sobject](https://github.com/salesforcecli/plugin-sobject/blob/2.0.34/src/commands/schema/generate/field.ts)_
+_See code: [@salesforce/plugin-sobject](https://github.com/salesforcecli/plugin-sobject/blob/2.0.35/src/commands/schema/generate/field.ts)_
 
 ## `sf schema generate platformevent`
 
@@ -11927,7 +11947,7 @@ EXAMPLES
     $ sf schema generate platformevent --label "My Platform Event"
 ```
 
-_See code: [@salesforce/plugin-sobject](https://github.com/salesforcecli/plugin-sobject/blob/2.0.34/src/commands/schema/generate/platformevent.ts)_
+_See code: [@salesforce/plugin-sobject](https://github.com/salesforcecli/plugin-sobject/blob/2.0.35/src/commands/schema/generate/platformevent.ts)_
 
 ## `sf schema generate sobject`
 
@@ -11984,7 +12004,7 @@ FLAG DESCRIPTIONS
     - Streaming API: With Bulk API and Sharing, classifies the custom object as an Enterprise Application object.
 ```
 
-_See code: [@salesforce/plugin-sobject](https://github.com/salesforcecli/plugin-sobject/blob/2.0.34/src/commands/schema/generate/sobject.ts)_
+_See code: [@salesforce/plugin-sobject](https://github.com/salesforcecli/plugin-sobject/blob/2.0.35/src/commands/schema/generate/sobject.ts)_
 
 ## `sf schema generate tab`
 
@@ -12032,7 +12052,7 @@ FLAG DESCRIPTIONS
     The API name for a custom object always ends in `__c`, such as `MyObject__c`.
 ```
 
-_See code: [@salesforce/plugin-sobject](https://github.com/salesforcecli/plugin-sobject/blob/2.0.34/src/commands/schema/generate/tab.ts)_
+_See code: [@salesforce/plugin-sobject](https://github.com/salesforcecli/plugin-sobject/blob/2.0.35/src/commands/schema/generate/tab.ts)_
 
 ## `sf search`
 
@@ -12095,7 +12115,7 @@ EXAMPLES
     $ sf sobject describe --sobject ApexCodeCoverage --use-tooling-api
 ```
 
-_See code: [@salesforce/plugin-schema](https://github.com/salesforcecli/plugin-schema/blob/4.0.20/src/commands/sobject/describe.ts)_
+_See code: [@salesforce/plugin-schema](https://github.com/salesforcecli/plugin-schema/blob/4.0.21/src/commands/sobject/describe.ts)_
 
 ## `sf sobject list`
 
@@ -12134,7 +12154,7 @@ EXAMPLES
     $ sf sobject list --sobject custom --target-org my-scratch-org
 ```
 
-_See code: [@salesforce/plugin-schema](https://github.com/salesforcecli/plugin-schema/blob/4.0.20/src/commands/sobject/list.ts)_
+_See code: [@salesforce/plugin-schema](https://github.com/salesforcecli/plugin-schema/blob/4.0.21/src/commands/sobject/list.ts)_
 
 ## `sf template generate analytics template`
 
