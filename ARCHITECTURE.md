@@ -26,7 +26,7 @@ Use the `.tgz` from `pack:npm` to test npm installs. The npm release workflow pu
 
 Use the exact same pinned plugin versions, CLI commit, lockfile, OS/architecture, Node, and packaging commands for both builds. Set `SF_SKIP_PLUGIN_BUNDLING=1` only for the baseline. Compare compressed bytes for each artifact format and unpacked file bytes; check that the inlined packages are absent only when no other package uses them. For npm, install the local `.tgz` into a clean prefix. For standalone, extract the tarball and run its own `bin/sf`.
 
-In the matching plugin checkout, run `TESTKIT_EXECUTABLE_PATH=/absolute/path/to/packaged/sf yarn test:nuts` separately against the baseline and bundled artifacts. Don't link or install the plugin into those CLIs. For templates, verify `sf plugins --core` reports the exact pinned version, and cover command help and generation with default and custom templates. Record artifact sizes, NUT counts, and any skipped cases.
+In the matching plugin checkout, set `TESTKIT_EXECUTABLE_PATH` to the packaged `sf` and put its directory first on `PATH` for tests that invoke `sf` directly. Set `SF_REDIRECTED=1` so the standalone launcher doesn't redirect to an existing updated CLI. Verify `sf plugins --core` shows the expected version before running `yarn test:nuts` against each artifact. Don't link or install the plugin into those CLIs. Record artifact sizes, NUT counts, and any skipped cases.
 
 ## Typical Salesforce Plugin
 
