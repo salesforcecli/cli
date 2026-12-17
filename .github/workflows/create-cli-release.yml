@@ -59,11 +59,14 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: ${{ github.event.release.tag_name }}
+          persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: ${{ vars.NODE_VERSION_OVERRIDE || 'lts/*' }}
           cache: yarn
-      - uses: salesforcecli/github-workflows/.github/actions/yarnInstallWithRetries@main
+      - uses: salesforcecli/github-workflows/.github/actions/retry@main
+        with:
+          command: yarn install --frozen-lockfile --network-timeout 600000
       - name: Check dependencies before packing
         run: |
           if [[ -n $(npm ls --depth=99 --parseable chalk@5.6.1) ]]; then
