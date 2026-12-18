@@ -1797,10 +1797,10 @@
   dependencies:
     "@oclif/core" "^5.1.17"
 
-"@oclif/plugin-not-found@4.0.7", "@oclif/plugin-not-found@^4.0.0":
-  version "4.0.7"
-  resolved "https://registry.yarnpkg.com/@oclif/plugin-not-found/-/plugin-not-found-4.0.7.tgz#be33f343be61044d759283dc01f747cfa6efe335"
-  integrity sha512-i1SKG/rnCx/uy2YYzo3mthouiV5sFC+LXbudwRbjDgHEY87uSGPQG02kRYuge5s5XDmn0c8FOqzu6IVbx1aV5w==
+"@oclif/plugin-not-found@4.0.8", "@oclif/plugin-not-found@^4.0.0":
+  version "4.0.8"
+  resolved "https://registry.yarnpkg.com/@oclif/plugin-not-found/-/plugin-not-found-4.0.8.tgz#55db6a4cec3052db4207f429a33994a464faae7d"
+  integrity sha512-VnDgyZ5Nl2krHjdnnkbAnLvJsDQD+vT2qspSbN+UO8pIC66y9aIHcRKF1kNz699Bat5dU3UUK4bV8d02d31GZw==
   dependencies:
     "@inquirer/prompts" "^7.10.1"
     "@oclif/core" "^5.1.9"
@@ -2181,12 +2181,12 @@
   resolved "https://registry.yarnpkg.com/@protobufjs/utf8/-/utf8-1.1.2.tgz#78d476333d85d5b1c792e257bca74ba080da49a4"
   integrity sha512-b1UQwcEZ4yCnMCD8DAL1VlbvBJE9/IX4FTIp7BG1xYpf29SLazLSrqUkj4w7Y5y7cCVP6E5tcqqcI0xemPkHug==
 
-"@salesforce/agents@^2.7.1":
-  version "2.7.2"
-  resolved "https://registry.yarnpkg.com/@salesforce/agents/-/agents-2.7.2.tgz#53010106a5eb3868185af18bbeba28a25e6804ee"
-  integrity sha512-6vP7XgxD7bm8xMU8CHsB/0+xd+igUc06vWNNwvhawP9cyQWLmgSQqCYEp3gqj4vJebUvY9C9vDF8PC6QGk0aOQ==
+"@salesforce/agents@^2.8.0":
+  version "2.9.0"
+  resolved "https://registry.yarnpkg.com/@salesforce/agents/-/agents-2.9.0.tgz#0c9272a831f68c344e59c198bf38b99cb49b4f82"
+  integrity sha512-cn4HX6ExmoaGntC/2SAq9O4ZOyU3K534trKEx/t+cdP6hMJVmZL406w7XEuHeVU51uI2/YeG4g/aQXo39oHZ5Q==
   dependencies:
-    "@salesforce/core" "^9.0.0"
+    "@salesforce/core" "^9.7.0"
     "@salesforce/kit" "^4.0.0"
     "@salesforce/source-deploy-retrieve" "^13.1.1"
     "@salesforce/types" "^1.8.0"
@@ -2224,7 +2224,7 @@
     strip-ansi "6.0.1"
     ts-retry-promise "^0.8.1"
 
-"@salesforce/core@^9.0.0", "@salesforce/core@^9.1.10", "@salesforce/core@^9.1.11", "@salesforce/core@^9.1.9", "@salesforce/core@^9.2.0", "@salesforce/core@^9.4.1", "@salesforce/core@^9.4.4", "@salesforce/core@^9.4.5", "@salesforce/core@^9.4.6", "@salesforce/core@^9.5.0", "@salesforce/core@^9.6.0", "@salesforce/core@^9.6.6", "@salesforce/core@^9.7.0", "@salesforce/core@^9.8.0":
+"@salesforce/core@^9.1.10", "@salesforce/core@^9.1.11", "@salesforce/core@^9.1.9", "@salesforce/core@^9.2.0", "@salesforce/core@^9.4.1", "@salesforce/core@^9.4.4", "@salesforce/core@^9.4.5", "@salesforce/core@^9.4.6", "@salesforce/core@^9.5.0", "@salesforce/core@^9.6.0", "@salesforce/core@^9.6.6", "@salesforce/core@^9.7.0", "@salesforce/core@^9.8.0", "@salesforce/core@^9.8.3":
   version "9.8.3"
   resolved "https://registry.yarnpkg.com/@salesforce/core/-/core-9.8.3.tgz#63743eec814c1b3f1bac8c494e872f256bc78213"
   integrity sha512-irHcCqBE8GliL5j2QDmwjsWbCe5tQmxPd8p9aj9kJp1S9tVDUjKjo0hBEsW6ZrsVJZaxkukL2yYn2r1iQNfcig==
@@ -2325,17 +2325,17 @@
     object-treeify "^2"
     tinyglobby "^0.2.17"
 
-"@salesforce/plugin-agent@2.5.3":
-  version "2.5.3"
-  resolved "https://registry.yarnpkg.com/@salesforce/plugin-agent/-/plugin-agent-2.5.3.tgz#9305fdae22d3359843e274202a668fc900335ee8"
-  integrity sha512-keGPLEr1afJGWm07V+zq1sEFqyrOKlf66JHp9boPtDaa/vL2iPKk0B+yz4O+q9SUVRToeSycoveEwDsqY16GdQ==
+"@salesforce/plugin-agent@2.5.4":
+  version "2.5.4"
+  resolved "https://registry.yarnpkg.com/@salesforce/plugin-agent/-/plugin-agent-2.5.4.tgz#ac531d2ae1e43728a5eeeff6fbfd33a94bec7bea"
+  integrity sha512-Rj3RWOLq0MNG16KJPaNKEiHzE+tsIPNlpP2tBwNCOpSZOjlcZooY6naNKYbW1jrrcr1r9ScnGXCERGax+nbRZQ==
   dependencies:
     "@inquirer/core" "^13.0.0"
     "@inquirer/prompts" "^9.0.0"
     "@oclif/core" "^5.1.17"
     "@oclif/multi-stage-output" "^1.0.10"
-    "@salesforce/agents" "^2.7.1"
-    "@salesforce/core" "^9.6.6"
+    "@salesforce/agents" "^2.8.0"
+    "@salesforce/core" "^9.8.3"
     "@salesforce/kit" "^4.0.12"
     "@salesforce/sf-plugins-core" "^13.0.14"
     "@salesforce/source-deploy-retrieve" "^13.16.3"
@@ -2589,14 +2589,14 @@
     "@salesforce/ts-types" "^3.0.1"
     debug "^4.4.3"
 
-"@salesforce/plugin-templates@57.10.3":
-  version "57.10.3"
-  resolved "https://registry.yarnpkg.com/@salesforce/plugin-templates/-/plugin-templates-57.10.3.tgz#ea3baee2f8977a1acd714e88533f211956034bdd"
-  integrity sha512-dqCFkHQvQ8p5Q4t9oAZw4EO9/HMAMQ1j5tGws53j831o1xr7Rg5BHX9UGI/XHaYZ8hdUUuQ2Q40x6t9OQxhoNQ==
+"@salesforce/plugin-templates@57.10.4":
+  version "57.10.4"
+  resolved "https://registry.yarnpkg.com/@salesforce/plugin-templates/-/plugin-templates-57.10.4.tgz#311eee941a97ec84a5319dcc7a0e1cdd1ddf20cd"
+  integrity sha512-JvPSfT8oEHRTCStJ78HGp1H8azQ3D17md1lDkAEvbj/6JzEd9IZni3HC92iY0XVxMeofxFBO/uEuocL7AjNUWQ==
   dependencies:
     "@salesforce/core" "^9.6.6"
     "@salesforce/sf-plugins-core" "^13.0.14"
-    "@salesforce/templates" "^67.0.0"
+    "@salesforce/templates" "^67.1.1"
 
 "@salesforce/plugin-trust@4.1.16", "@salesforce/plugin-trust@^4.1.6":
   version "4.1.16"
@@ -2701,10 +2701,10 @@
     o11y_schema "^260.65.0"
     proxy-agent "^8.0.3"
 
-"@salesforce/templates@^67.0.0":
-  version "67.0.0"
-  resolved "https://registry.yarnpkg.com/@salesforce/templates/-/templates-67.0.0.tgz#e4f594af3d527ce0b6818817866073d2f70213d3"
-  integrity sha512-0+xt0ZpVW9r7e0Nrgttq5IbMYwDdn3YK1Ied/CptoAsAm6++o2PGKqomF+evEYxGVyX1vKcP68aSSOlcQq+TZg==
+"@salesforce/templates@^67.1.1":
+  version "67.1.1"
+  resolved "https://registry.yarnpkg.com/@salesforce/templates/-/templates-67.1.1.tgz#38ae0bd58e6ec93fb63a2dee3588da6d7f4135ad"
+  integrity sha512-+dSyTgsssMcfJfkiYspwmru3aUvy0I0Yil0rNkeN5bz0RmpEhf0dXpFu2gsn2UmsJJHtl/zkKb5yDRMA+xHNmQ==
   dependencies:
     "@effect/platform-node" "4.2.0"
     "@salesforce/vscode-i18n" "^66.8.0"
