@@ -1719,7 +1719,7 @@
     node-gyp "^12.1.0"
     proc-log "^6.0.0"
 
-"@oclif/core@5.1.18", "@oclif/core@^5.0.0", "@oclif/core@^5.1.12", "@oclif/core@^5.1.15", "@oclif/core@^5.1.17", "@oclif/core@^5.1.7", "@oclif/core@^5.1.8", "@oclif/core@^5.1.9":
+"@oclif/core@5.1.18", "@oclif/core@^5.0.0", "@oclif/core@^5.1.12", "@oclif/core@^5.1.15", "@oclif/core@^5.1.17", "@oclif/core@^5.1.18", "@oclif/core@^5.1.7", "@oclif/core@^5.1.8", "@oclif/core@^5.1.9":
   version "5.1.18"
   resolved "https://registry.yarnpkg.com/@oclif/core/-/core-5.1.18.tgz#808caf87e5d8feacf4aa239351ef6a1cd5031c35"
   integrity sha512-+xOC24L+EkmOD6dag7+8YVwg3gBZMLwGfy5AvUB8u3tCyAy1y4oeg0xRczAHbNHeLdGLhmQNnDX5oBP6a7UHKg==
@@ -1781,12 +1781,12 @@
     semver "^7.8.5"
     ts-json-schema-generator "^2.9.0"
 
-"@oclif/plugin-commands@5.0.16":
-  version "5.0.16"
-  resolved "https://registry.yarnpkg.com/@oclif/plugin-commands/-/plugin-commands-5.0.16.tgz#7472c70370ef0650f84a62cdbd83cb43ea11fdc0"
-  integrity sha512-2PMLX+nlnw6HJDxh8nxsfBzNB5+Q9XOB/+SdTu5DPi8Xqzzhkwst3tKUCeqQEN2sr8yWYR1fdNrAJ0ZUFxWI4g==
+"@oclif/plugin-commands@5.0.18":
+  version "5.0.18"
+  resolved "https://registry.yarnpkg.com/@oclif/plugin-commands/-/plugin-commands-5.0.18.tgz#850a27bc27af9a0fad1604ade19102355c456a52"
+  integrity sha512-MG5PbF4+kJ7DLYUmPf9S5n3u+7PSc9M5DuYEur3+PB5QdwIWDQwsxkj0LORbqaDMKc0DDGNP6tqW7s/q9/32TQ==
   dependencies:
-    "@oclif/core" "^5.1.17"
+    "@oclif/core" "^5.1.18"
     "@oclif/table" "^1.0.8"
     lodash "^4.18.1"
     object-treeify "^4.0.1"
@@ -1798,22 +1798,22 @@
   dependencies:
     "@oclif/core" "^5.1.17"
 
-"@oclif/plugin-not-found@4.0.12", "@oclif/plugin-not-found@^4.0.0":
-  version "4.0.12"
-  resolved "https://registry.yarnpkg.com/@oclif/plugin-not-found/-/plugin-not-found-4.0.12.tgz#b0a0a56d45f7532ed906c56e7278bfdd46b27116"
-  integrity sha512-AX5pmw8buNpoQc2TYrd3xNrQqYnPh8nM9VAPxvcIvOtJQCV+Fpj2uFiEj9IlU54a4rp7/s9nuFaCNEldQi7VcA==
+"@oclif/plugin-not-found@4.0.14", "@oclif/plugin-not-found@^4.0.0":
+  version "4.0.14"
+  resolved "https://registry.yarnpkg.com/@oclif/plugin-not-found/-/plugin-not-found-4.0.14.tgz#7866a4ad314148190554ee7556f85da24a2fc893"
+  integrity sha512-T2H4AxrORlHE9HBI9MQMUIQE/2uN2I30Xvs+dElZuMIYdG3If2basKqlLaJLOTzy7lpMlIPThXUd6Mbb/hHxBQ==
   dependencies:
     "@inquirer/prompts" "^7.10.1"
-    "@oclif/core" "^5.1.9"
+    "@oclif/core" "^5.1.18"
     ansis "^3.17.0"
     fast-levenshtein "^3.0.0"
 
-"@oclif/plugin-plugins@7.0.21":
-  version "7.0.21"
-  resolved "https://registry.yarnpkg.com/@oclif/plugin-plugins/-/plugin-plugins-7.0.21.tgz#2692a6c68b1e7fca37db3bc32b00f81de43dcba8"
-  integrity sha512-8JsN2mq82p5W95ba39wpylvL8wSsroy7CqGWF5yOlgALRmlOc4zvRFwXoVYJZxQDz+nDB80oHicTp8WRo45ujw==
+"@oclif/plugin-plugins@7.0.22":
+  version "7.0.22"
+  resolved "https://registry.yarnpkg.com/@oclif/plugin-plugins/-/plugin-plugins-7.0.22.tgz#9e2e8d2b4ee50f4ad8b345785b32581225b3c470"
+  integrity sha512-GFTYwzfb6y8CDhy1amux+JDmcDi78tRBnOkmV4dD95fAi+yoxV6WPqLiplIttC91r98RjMWtKkQSFQc95YYW5w==
   dependencies:
-    "@oclif/core" "^5.1.17"
+    "@oclif/core" "^5.1.18"
     ansis "^3.17.0"
     debug "^4.4.0"
     npm "^11.21.3"
@@ -1850,10 +1850,10 @@
     semver "^7.8.6"
     tar-fs "^2.1.6"
 
-"@oclif/plugin-version@3.0.14":
-  version "3.0.14"
-  resolved "https://registry.yarnpkg.com/@oclif/plugin-version/-/plugin-version-3.0.14.tgz#ddbb1b7c3fc082ea0418639e621b8637e4806c57"
-  integrity sha512-aObcBVukZjUZOH9sI9GtVhG1MjDQa1pdQzOppTpEnLtMeHpRbyQxBf2RXL+2FCsU6LKafShqA0vfT4lm/LJpPQ==
+"@oclif/plugin-version@3.0.15":
+  version "3.0.15"
+  resolved "https://registry.yarnpkg.com/@oclif/plugin-version/-/plugin-version-3.0.15.tgz#7aaca46fc946c3cdfb13c1ba178a1c196b3a89cf"
+  integrity sha512-l/RHilxg9WMSw4/N+apnY9bbFw4IsSMCXdGe1QazR/+zEimiTW0vzrHkqi7RhPpHcclSoc6ynX8UVfSrcnWcfg==
   dependencies:
     "@oclif/core" "^5.1.17"
     ansis "^3.17.0"
