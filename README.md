@@ -25,7 +25,7 @@ $ npm install -g @salesforce/cli
 $ sf COMMAND
 running command...
 $ sf (--version|-v)
-@salesforce/cli/2.164.3 linux-x64 node-v26.15.1
+@salesforce/cli/2.164.4 linux-x64 node-v26.15.1
 $ sf --help [COMMAND]
 USAGE
   $ sf COMMAND
@@ -5658,7 +5658,7 @@ DESCRIPTION
   Display help for sf.
 ```
 
-_See code: [@oclif/plugin-help](https://github.com/oclif/plugin-help/blob/7.0.13/src/commands/help.ts)_
+_See code: [@oclif/plugin-help](https://github.com/oclif/plugin-help/blob/7.0.15/src/commands/help.ts)_
 
 ## `sf info releasenotes display`
 
@@ -13505,7 +13505,7 @@ EXAMPLES
     $ sf update --available
 ```
 
-_See code: [@oclif/plugin-update](https://github.com/oclif/plugin-update/blob/5.0.19/src/commands/update.ts)_
+_See code: [@oclif/plugin-update](https://github.com/oclif/plugin-update/blob/5.0.20/src/commands/update.ts)_
 
 ## `sf version`
 
@@ -13525,7 +13525,7 @@ FLAG DESCRIPTIONS
     Additionally shows the architecture, node version, operating system, and versions of plugins that the CLI is using.
 ```
 
-_See code: [@oclif/plugin-version](https://github.com/oclif/plugin-version/blob/3.0.15/src/commands/version.ts)_
+_See code: [@oclif/plugin-version](https://github.com/oclif/plugin-version/blob/3.0.16/src/commands/version.ts)_
 
 ## `sf which`
 
@@ -13559,7 +13559,7 @@ EXAMPLES
     $ sf which "foo bar baz"
 ```
 
-_See code: [@oclif/plugin-which](https://github.com/oclif/plugin-which/blob/4.0.14/src/commands/which.ts)_
+_See code: [@oclif/plugin-which](https://github.com/oclif/plugin-which/blob/4.0.16/src/commands/which.ts)_
 
 <!-- commandsstop -->
 

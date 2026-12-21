@@ -1791,12 +1791,12 @@
     lodash "^4.18.1"
     object-treeify "^4.0.1"
 
-"@oclif/plugin-help@7.0.13", "@oclif/plugin-help@^7.0.0":
-  version "7.0.13"
-  resolved "https://registry.yarnpkg.com/@oclif/plugin-help/-/plugin-help-7.0.13.tgz#acff6e2137ba23c6697690bea9d7a1d412f8a0b9"
-  integrity sha512-JhT03ovbzGfQ+E/v75MDToDQHJxr6aFXxy8z9BGxaaBGg8v/YCT3peg+XQkvuf3InMaugGqq5vxxXx8V6zE0BA==
+"@oclif/plugin-help@7.0.15", "@oclif/plugin-help@^7.0.0":
+  version "7.0.15"
+  resolved "https://registry.yarnpkg.com/@oclif/plugin-help/-/plugin-help-7.0.15.tgz#dbea006c83e4eea168bce4643df5b0473937544a"
+  integrity sha512-uxWOCImQbVcvpitkbh05ZRbhwkZHNlo0dzYlSFoUSlnjxGXGF0453LC0vMtujJQicZg0r5tEu5N6jrQhPOI+mw==
   dependencies:
-    "@oclif/core" "^5.1.17"
+    "@oclif/core" "^5.1.18"
 
 "@oclif/plugin-not-found@4.0.14", "@oclif/plugin-not-found@^4.0.0":
   version "4.0.14"
@@ -1834,13 +1834,13 @@
     ansi-escapes "^7.3.0"
     inquirer-autocomplete-standalone "^0.8.1"
 
-"@oclif/plugin-update@5.0.19":
-  version "5.0.19"
-  resolved "https://registry.yarnpkg.com/@oclif/plugin-update/-/plugin-update-5.0.19.tgz#1f601ea7683f1923516d3004e6cfeedea345c7a5"
-  integrity sha512-TJHIBIPPCM5ZhV+G+5vn6fnc5Om5l6XGlI+a4Y6SLFqhqI1hf4CFW/MJxpm3Wh66tz6j3GoWs6c9gzbeuuMM6Q==
+"@oclif/plugin-update@5.0.20":
+  version "5.0.20"
+  resolved "https://registry.yarnpkg.com/@oclif/plugin-update/-/plugin-update-5.0.20.tgz#e996530462ced42075aa1c33de1fe770db988320"
+  integrity sha512-Ul5AkuUZBqBrS+aZRdzyFFBpD87J8V7E/HZtU+K2qackBDIvqYcuYmll35R/s9uRNaoCK5MDYzRTXUc7MXD9zg==
   dependencies:
     "@inquirer/select" "^2.5.0"
-    "@oclif/core" "^5.1.17"
+    "@oclif/core" "^5.1.18"
     "@oclif/table" "^1.0.6"
     ansis "^3.17.0"
     debug "^4.4.1"
@@ -1850,12 +1850,12 @@
     semver "^7.8.6"
     tar-fs "^2.1.6"
 
-"@oclif/plugin-version@3.0.15":
-  version "3.0.15"
-  resolved "https://registry.yarnpkg.com/@oclif/plugin-version/-/plugin-version-3.0.15.tgz#7aaca46fc946c3cdfb13c1ba178a1c196b3a89cf"
-  integrity sha512-l/RHilxg9WMSw4/N+apnY9bbFw4IsSMCXdGe1QazR/+zEimiTW0vzrHkqi7RhPpHcclSoc6ynX8UVfSrcnWcfg==
+"@oclif/plugin-version@3.0.16":
+  version "3.0.16"
+  resolved "https://registry.yarnpkg.com/@oclif/plugin-version/-/plugin-version-3.0.16.tgz#5069abb9bc63177a6ef31f90e3842cd081528f16"
+  integrity sha512-tkmJVrKS9f0ss1sD8/1mUZ1dkuaBDX5uuG76xYXrA0i2oioxXCOd9gKI1vkIDGRH6GlMdtxlqD6LVw9oEU3+Eg==
   dependencies:
-    "@oclif/core" "^5.1.17"
+    "@oclif/core" "^5.1.18"
     ansis "^3.17.0"
     which "^4"
 
@@ -1871,12 +1871,12 @@
     registry-auth-token "^5.1.1"
     undici "^7.16.0"
 
-"@oclif/plugin-which@4.0.14":
-  version "4.0.14"
-  resolved "https://registry.yarnpkg.com/@oclif/plugin-which/-/plugin-which-4.0.14.tgz#3832333e5dc75bb6cf5d7bc2f11b85010a85e747"
-  integrity sha512-uLIm9aLyDa6zd902G7EYXpzJixVtlJp+AhsvHV26eMHvAHxauFWT+7MYUQPDh7Tv0ORQ5neT4YiE86eEs9CglA==
+"@oclif/plugin-which@4.0.16":
+  version "4.0.16"
+  resolved "https://registry.yarnpkg.com/@oclif/plugin-which/-/plugin-which-4.0.16.tgz#3e4e9ce16439944b91ee0832c33cc4fe6fd48df1"
+  integrity sha512-cP68uJNnRjDbUjK5ABOsu6Ddh5aota8v1X3j0Tzm1Y1HwcwXNtEAo9H4JafW7gV6ywjLO05cQMGEC3m16feNZQ==
   dependencies:
-    "@oclif/core" "^5.1.17"
+    "@oclif/core" "^5.1.18"
     ansis "^3.17.0"
 
 "@oclif/table@^1.0.0", "@oclif/table@^1.0.6", "@oclif/table@^1.0.8":
