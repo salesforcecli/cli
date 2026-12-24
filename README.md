@@ -25,7 +25,7 @@ $ npm install -g @salesforce/cli
 $ sf COMMAND
 running command...
 $ sf (--version|-v)
-@salesforce/cli/2.164.6 linux-x64 node-v26.15.1
+@salesforce/cli/2.164.7 linux-x64 node-v26.15.1
 $ sf --help [COMMAND]
 USAGE
   $ sf COMMAND
@@ -4153,7 +4153,7 @@ DESCRIPTION
   List all sf commands.
 ```
 
-_See code: [@oclif/plugin-commands](https://github.com/oclif/plugin-commands/blob/5.0.19/src/commands/commands.ts)_
+_See code: [@oclif/plugin-commands](https://github.com/oclif/plugin-commands/blob/5.0.20/src/commands/commands.ts)_
 
 ## `sf config get`
 
@@ -12068,7 +12068,7 @@ DESCRIPTION
   Once you select a command, hit enter and it will show the help for that command.
 ```
 
-_See code: [@oclif/plugin-search](https://github.com/oclif/plugin-search/blob/2.0.17/src/commands/search.ts)_
+_See code: [@oclif/plugin-search](https://github.com/oclif/plugin-search/blob/2.0.18/src/commands/search.ts)_
 
 ## `sf sobject describe`
 
@@ -13505,7 +13505,7 @@ EXAMPLES
     $ sf update --available
 ```
 
-_See code: [@oclif/plugin-update](https://github.com/oclif/plugin-update/blob/5.0.20/src/commands/update.ts)_
+_See code: [@oclif/plugin-update](https://github.com/oclif/plugin-update/blob/5.0.21/src/commands/update.ts)_
 
 ## `sf version`
 
